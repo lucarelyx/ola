@@ -190,6 +190,10 @@ button { color: inherit; }
 .answer-option { min-height: 47px; display: flex; align-items: center; gap: 12px; padding: 0 13px; border: 1px solid #e7eaf0; border-radius: 9px; color: #536073; background: #fff; text-align: left; cursor: pointer; transition: border .15s ease, background .15s ease, transform .15s ease; }
 .answer-option:hover { border-color: #b8c9f2; transform: translateY(-1px); }
 .answer-option.selected { border-color: #8eabf1; color: #244aab; background: #f3f6ff; }
+.answer-select, .answer-other { width: 100%; min-height: 48px; padding: 0 13px; border: 1px solid #e7eaf0; border-radius: 9px; color: #536073; background: #fff; font: inherit; }
+.answer-select:focus, .answer-other:focus { border-color: #9bb2ef; outline: 3px solid #2459e012; }
+.answer-select:invalid, .answer-select option[value=""] { color: #9aa5b4; }
+.button-blue:disabled { opacity: .48; cursor: not-allowed; transform: none; box-shadow: none; }
 .answer-option-index { width: 21px; height: 21px; display: grid; place-items: center; border-radius: 6px; color: #9aa5b4; background: #f3f5f8; font-size: 8px; font-weight: 700; }
 .answer-option.selected .answer-option-index { color: #4169c9; background: #e5edff; }
 .answer-option > span:nth-child(2) { flex: 1; font-size: 11px; font-weight: 550; }
@@ -638,4 +642,52 @@ button { color: inherit; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
+
+@media (max-width: 620px) {
+  body { font-size: 16px; }
+  .hero-description { font-size: 16px; line-height: 1.65; }
+  .hero-note { align-items: flex-start; gap: 9px; font-size: 12px; line-height: 1.5; }
+  .onboarding-aside > p { font-size: 13px; line-height: 1.55; }
+  .onboarding-aside-foot { font-size: 11px; }
+  .question-heading p { font-size: 13px; }
+  .answer-option { min-height: 48px; }
+  .answer-option > span:nth-child(2), .answer-select, .answer-other { font-size: 14px; }
+  .onboarding-form-footer .button { min-height: 44px; font-size: 12px; }
+  .finished-summary span { font-size: 9px; }
+  .finished-summary strong { font-size: 12px; }
+  .onboarding-footer, .onboarding-footer span:last-child { font-size: 9px; }
+  .mobile-nav-link { min-width: 60px; font-size: 10px; }
+  .dashboard-welcome p:not(.section-kicker) { max-width: 260px; font-size: 14px; line-height: 1.5; }
+  .welcome-location { font-size: 10px; }
+  .dashboard-hero-label { font-size: 9px; }
+  .dashboard-hero-copy > p { max-width: 230px; font-size: 13px; line-height: 1.5; }
+  .button-hero { max-width: 190px; min-height: 40px; font-size: 11px; }
+  .progress-ring span { font-size: 7px; }
+  .progress-caption { max-width: 96px; font-size: 9px; }
+  .progress-link { font-size: 10px; }
+  .panel-heading h3 { font-size: 15px; }
+  .next-step-copy strong { font-size: 12px; }
+  .next-step-copy span { max-width: 225px; font-size: 11px; line-height: 1.5; }
+  .profile-facts > div > span { font-size: 9px; }
+  .profile-facts strong { font-size: 12px; line-height: 1.45; }
+  .profile-panel-link { font-size: 11px; }
+  .dashboard-guide-grid .guide-card h3, .guide-grid .guide-card h3 { font-size: 14px; }
+  .dashboard-guide-grid .guide-card p, .guide-grid .guide-card p { font-size: 12px; line-height: 1.5; }
+  .dashboard-note, .checklist-footnote, .search-hint { font-size: 11px; line-height: 1.55; }
+  .page-intro > div > p:last-child, .checklist-summary-copy > p:last-child, .search-intro > p:not(.section-kicker) { font-size: 13px; line-height: 1.55; }
+  .guides-meta, .guides-meta > span:last-child { font-size: 9px; }
+  .detail-hero > p:not(.section-kicker) { font-size: 13px; line-height: 1.55; }
+  .detail-prose, .detail-list p, .procedure-list p, .mistake-list li { font-size: 13px; line-height: 1.6; }
+  .detail-fact strong { font-size: 12px; line-height: 1.5; }
+  .official-card > p:not(.section-kicker), .official-links a, .validation-note p { font-size: 12px; line-height: 1.55; }
+  .detail-checklist-link { font-size: 12px; }
+  .filter-tabs button { min-height: 36px; padding-inline: 11px; font-size: 11px; }
+  .tasks-count, .checklist-group-title { font-size: 10px; }
+  .task-row-copy strong { font-size: 13px; }
+  .task-row-copy p { max-width: 280px; font-size: 11px; line-height: 1.5; }
+  .task-state { font-size: 10px; }
+  .task-guide-link { font-size: 11px; }
+  .empty-state h3 { font-size: 14px; }
+  .empty-state p { font-size: 12px; }
 }

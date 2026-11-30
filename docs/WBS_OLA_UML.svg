@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3000" height="1710" viewBox="0 0 3000 1710">
+<rect width="3000" height="1710" fill="#FCFCFD"/>
+<text x="155" y="55" font-family="Arial" font-size="38px" fill="#24282D" font-weight="bold" text-anchor="start">WBS del proyecto Olá</text>
+<text x="155" y="89" font-family="Arial" font-size="20px" fill="#68707A" font-weight="normal" text-anchor="start">Diagrama estilo UML de paquetes de trabajo</text>
+<text x="155" y="122" font-family="Arial" font-size="18px" fill="#68707A" font-weight="normal" text-anchor="start">Gestión abre la estructura. Integración figura al final, pero sus tareas se repiten a lo largo de todo el proyecto.</text>
+<rect x="1195" y="145" width="610" height="76" rx="8" fill="#24282D"/>
+<text x="1500" y="177" font-family="Arial" font-size="24px" fill="#FFFFFF" font-weight="bold" text-anchor="middle">1.0  Proyecto Olá</text>
+<text x="1500" y="204" font-family="Arial" font-size="17px" fill="#FFFFFF" font-weight="normal" text-anchor="middle">Plataforma web y piloto comercial en Barcelona</text>
+<path d="M 1500 221 V 255 H 105 M 1500 255 H 1585" fill="none" stroke="#AEB4BC" stroke-width="3"/>
+<path d="M 105 255 V 1317" fill="none" stroke="#AEB4BC" stroke-width="3"/>
+<path d="M 105 397 H 155" fill="none" stroke="#AEB4BC" stroke-width="3"/>
+<path d="M 105 627 H 155" fill="none" stroke="#AEB4BC" stroke-width="3"/>
+<path d="M 105 857 H 155" fill="none" stroke="#AEB4BC" stroke-width="3"/>
+<path d="M 105 1087 H 155" fill="none" stroke="#AEB4BC" stroke-width="3"/>
+<path d="M 105 1317 H 155" fill="none" stroke="#AEB4BC" stroke-width="3"/>
+<path d="M 1585 255 V 1317" fill="none" stroke="#AEB4BC" stroke-width="3"/>
+<path d="M 1585 397 H 1640" fill="none" stroke="#AEB4BC" stroke-width="3"/>
+<path d="M 1585 627 H 1640" fill="none" stroke="#AEB4BC" stroke-width="3"/>
+<path d="M 1585 857 H 1640" fill="none" stroke="#AEB4BC" stroke-width="3"/>
+<path d="M 1585 1087 H 1640" fill="none" stroke="#AEB4BC" stroke-width="3"/>
+<path d="M 1585 1317 H 1640" fill="none" stroke="#AEB4BC" stroke-width="3"/>
+<path d="M 2708 305 V 1317 H 2675 M 2689 1308 L 2675 1317 L 2689 1326" fill="none" stroke="#B5122B" stroke-width="4" stroke-dasharray="10 8"/>
+<rect x="155" y="311" width="1030" height="189" fill="#FFFFFF" stroke="#8A929B" stroke-width="2"/>
+<path d="M 179 311 V 295 H 355 V 311" fill="#F2F3F5" stroke="#8A929B" stroke-width="2"/>
+<text x="191" y="316" font-family="Arial" font-size="14px" fill="#68707A" font-weight="bold" text-anchor="start">«WBS»</text>
+<rect x="156" y="312" width="1028" height="53" fill="#F2F3F5"/>
+<line x1="155" y1="365" x2="1185" y2="365" stroke="#8A929B" stroke-width="1.5"/>
+<text x="179" y="347" font-family="Arial" font-size="19px" fill="#B5122B" font-weight="bold" text-anchor="start">1.1</text>
+<text x="247" y="347" font-family="Arial" font-size="20px" fill="#24282D" font-weight="bold" text-anchor="start">Gestión del proyecto</text>
+<text x="178" y="394" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.1.1</text>
+<text x="265" y="394" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Caso de negocio, objetivos y acta de constitución</text>
+<text x="178" y="415" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.1.2</text>
+<text x="265" y="415" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Plan de alcance, tiempo, costes, recursos y calidad</text>
+<text x="178" y="436" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.1.3</text>
+<text x="265" y="436" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Gobierno del equipo, interesados y RACI</text>
+<text x="178" y="457" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.1.4</text>
+<text x="265" y="457" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Seguimiento de avance, presupuesto y decisiones</text>
+<text x="178" y="478" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.1.5</text>
+<text x="265" y="478" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Gestión de riesgos, incidencias y comunicaciones</text>
+<rect x="155" y="541" width="1030" height="189" fill="#FFFFFF" stroke="#8A929B" stroke-width="2"/>
+<path d="M 179 541 V 525 H 355 V 541" fill="#F2F3F5" stroke="#8A929B" stroke-width="2"/>
+<text x="191" y="546" font-family="Arial" font-size="14px" fill="#68707A" font-weight="bold" text-anchor="start">«WBS»</text>
+<rect x="156" y="542" width="1028" height="53" fill="#F2F3F5"/>
+<line x1="155" y1="595" x2="1185" y2="595" stroke="#8A929B" stroke-width="1.5"/>
+<text x="179" y="577" font-family="Arial" font-size="19px" fill="#B5122B" font-weight="bold" text-anchor="start">1.2</text>
+<text x="247" y="577" font-family="Arial" font-size="18px" fill="#24282D" font-weight="bold" text-anchor="start">Investigación y definición del servicio</text>
+<text x="178" y="624" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.2.1</text>
+<text x="265" y="624" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Investigar necesidades de estudiantes y centros</text>
+<text x="178" y="645" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.2.2</text>
+<text x="265" y="645" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Mapear recorrido de llegada y puntos de fricción</text>
+<text x="178" y="666" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.2.3</text>
+<text x="265" y="666" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Priorizar requisitos y criterios de aceptación</text>
+<rect x="155" y="771" width="1030" height="189" fill="#FFFFFF" stroke="#8A929B" stroke-width="2"/>
+<path d="M 179 771 V 755 H 355 V 771" fill="#F2F3F5" stroke="#8A929B" stroke-width="2"/>
+<text x="191" y="776" font-family="Arial" font-size="14px" fill="#68707A" font-weight="bold" text-anchor="start">«WBS»</text>
+<rect x="156" y="772" width="1028" height="53" fill="#F2F3F5"/>
+<line x1="155" y1="825" x2="1185" y2="825" stroke="#8A929B" stroke-width="1.5"/>
+<text x="179" y="807" font-family="Arial" font-size="19px" fill="#B5122B" font-weight="bold" text-anchor="start">1.3</text>
+<text x="247" y="807" font-family="Arial" font-size="20px" fill="#24282D" font-weight="bold" text-anchor="start">Diseño de producto y contenidos</text>
+<text x="178" y="854" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.3.1</text>
+<text x="265" y="854" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Definir servicio, flujos y arquitectura de información</text>
+<text x="178" y="875" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.3.2</text>
+<text x="265" y="875" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Evaluar prototipo de referencia y validar experiencia</text>
+<text x="178" y="896" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.3.3</text>
+<text x="265" y="896" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Preparar seis guías en español e inglés</text>
+<text x="178" y="917" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.3.4</text>
+<text x="265" y="917" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Definir gobierno editorial y revisión de contenidos</text>
+<rect x="155" y="1001" width="1030" height="189" fill="#FFFFFF" stroke="#8A929B" stroke-width="2"/>
+<path d="M 179 1001 V 985 H 355 V 1001" fill="#F2F3F5" stroke="#8A929B" stroke-width="2"/>
+<text x="191" y="1006" font-family="Arial" font-size="14px" fill="#68707A" font-weight="bold" text-anchor="start">«WBS»</text>
+<rect x="156" y="1002" width="1028" height="53" fill="#F2F3F5"/>
+<line x1="155" y1="1055" x2="1185" y2="1055" stroke="#8A929B" stroke-width="1.5"/>
+<text x="179" y="1037" font-family="Arial" font-size="19px" fill="#B5122B" font-weight="bold" text-anchor="start">1.4</text>
+<text x="247" y="1037" font-family="Arial" font-size="20px" fill="#24282D" font-weight="bold" text-anchor="start">Desarrollo de la plataforma web</text>
+<text x="178" y="1084" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.4.1</text>
+<text x="265" y="1084" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Definir arquitectura y decisiones técnicas</text>
+<text x="178" y="1105" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.4.2</text>
+<text x="265" y="1105" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Construir onboarding, perfil y checklist</text>
+<text x="178" y="1126" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.4.3</text>
+<text x="265" y="1126" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Implementar guías, búsqueda y administración</text>
+<text x="178" y="1147" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.4.4</text>
+<text x="265" y="1147" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Publicar web y entregar documentación operativa</text>
+<rect x="155" y="1231" width="1030" height="189" fill="#FFFFFF" stroke="#8A929B" stroke-width="2"/>
+<path d="M 179 1231 V 1215 H 355 V 1231" fill="#F2F3F5" stroke="#8A929B" stroke-width="2"/>
+<text x="191" y="1236" font-family="Arial" font-size="14px" fill="#68707A" font-weight="bold" text-anchor="start">«WBS»</text>
+<rect x="156" y="1232" width="1028" height="53" fill="#F2F3F5"/>
+<line x1="155" y1="1285" x2="1185" y2="1285" stroke="#8A929B" stroke-width="1.5"/>
+<text x="179" y="1267" font-family="Arial" font-size="19px" fill="#B5122B" font-weight="bold" text-anchor="start">1.5</text>
+<text x="247" y="1267" font-family="Arial" font-size="18px" fill="#24282D" font-weight="bold" text-anchor="start">Validación y preparación del lanzamiento</text>
+<text x="178" y="1314" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.5.1</text>
+<text x="265" y="1314" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Probar flujos y compatibilidad</text>
+<text x="178" y="1335" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.5.2</text>
+<text x="265" y="1335" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Revisar privacidad, accesibilidad y contenidos</text>
+<text x="178" y="1356" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.5.3</text>
+<text x="265" y="1356" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Resolver incidencias críticas y autorizar lanzamiento</text>
+<rect x="1640" y="311" width="1030" height="189" fill="#FFFFFF" stroke="#8A929B" stroke-width="2"/>
+<path d="M 1664 311 V 295 H 1840 V 311" fill="#F2F3F5" stroke="#8A929B" stroke-width="2"/>
+<text x="1676" y="316" font-family="Arial" font-size="14px" fill="#68707A" font-weight="bold" text-anchor="start">«WBS»</text>
+<rect x="1641" y="312" width="1028" height="53" fill="#F2F3F5"/>
+<line x1="1640" y1="365" x2="2670" y2="365" stroke="#8A929B" stroke-width="1.5"/>
+<text x="1664" y="347" font-family="Arial" font-size="19px" fill="#B5122B" font-weight="bold" text-anchor="start">1.6</text>
+<text x="1732" y="347" font-family="Arial" font-size="20px" fill="#24282D" font-weight="bold" text-anchor="start">Marketing y lanzamiento</text>
+<text x="1663" y="394" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.6.1</text>
+<text x="1750" y="394" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Definir posicionamiento, identidad y mensajes</text>
+<text x="1663" y="415" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.6.2</text>
+<text x="1750" y="415" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Planificar canales, calendario y métricas</text>
+<text x="1663" y="436" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.6.3</text>
+<text x="1750" y="436" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Crear materiales y ejecutar campaña</text>
+<rect x="1640" y="541" width="1030" height="189" fill="#FFFFFF" stroke="#8A929B" stroke-width="2"/>
+<path d="M 1664 541 V 525 H 1840 V 541" fill="#F2F3F5" stroke="#8A929B" stroke-width="2"/>
+<text x="1676" y="546" font-family="Arial" font-size="14px" fill="#68707A" font-weight="bold" text-anchor="start">«WBS»</text>
+<rect x="1641" y="542" width="1028" height="53" fill="#F2F3F5"/>
+<line x1="1640" y1="595" x2="2670" y2="595" stroke="#8A929B" stroke-width="1.5"/>
+<text x="1664" y="577" font-family="Arial" font-size="19px" fill="#B5122B" font-weight="bold" text-anchor="start">1.7</text>
+<text x="1732" y="577" font-family="Arial" font-size="20px" fill="#24282D" font-weight="bold" text-anchor="start">Ventas y alianzas institucionales</text>
+<text x="1663" y="624" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.7.1</text>
+<text x="1750" y="624" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Definir oferta, precio y condiciones piloto</text>
+<text x="1663" y="645" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.7.2</text>
+<text x="1750" y="645" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Prospectar instituciones y hacer demostraciones</text>
+<text x="1663" y="666" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.7.3</text>
+<text x="1750" y="666" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Preparar propuestas y negociar acuerdos</text>
+<text x="1663" y="687" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.7.4</text>
+<text x="1750" y="687" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Activar centros y coordinar participantes</text>
+<rect x="1640" y="771" width="1030" height="189" fill="#FFFFFF" stroke="#8A929B" stroke-width="2"/>
+<path d="M 1664 771 V 755 H 1840 V 771" fill="#F2F3F5" stroke="#8A929B" stroke-width="2"/>
+<text x="1676" y="776" font-family="Arial" font-size="14px" fill="#68707A" font-weight="bold" text-anchor="start">«WBS»</text>
+<rect x="1641" y="772" width="1028" height="53" fill="#F2F3F5"/>
+<line x1="1640" y1="825" x2="2670" y2="825" stroke="#8A929B" stroke-width="1.5"/>
+<text x="1664" y="807" font-family="Arial" font-size="19px" fill="#B5122B" font-weight="bold" text-anchor="start">1.8</text>
+<text x="1732" y="807" font-family="Arial" font-size="20px" fill="#24282D" font-weight="bold" text-anchor="start">Operación y evaluación del piloto</text>
+<text x="1663" y="854" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.8.1</text>
+<text x="1750" y="854" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Preparar operación, soporte y guías de uso</text>
+<text x="1663" y="875" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.8.2</text>
+<text x="1750" y="875" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Ejecutar piloto de hasta tres meses</text>
+<text x="1663" y="896" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.8.3</text>
+<text x="1750" y="896" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Medir uso y recopilar feedback</text>
+<text x="1663" y="917" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.8.4</text>
+<text x="1750" y="917" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Elaborar informe del piloto</text>
+<rect x="1640" y="1001" width="1030" height="189" fill="#FFFFFF" stroke="#8A929B" stroke-width="2"/>
+<path d="M 1664 1001 V 985 H 1840 V 1001" fill="#F2F3F5" stroke="#8A929B" stroke-width="2"/>
+<text x="1676" y="1006" font-family="Arial" font-size="14px" fill="#68707A" font-weight="bold" text-anchor="start">«WBS»</text>
+<rect x="1641" y="1002" width="1028" height="53" fill="#F2F3F5"/>
+<line x1="1640" y1="1055" x2="2670" y2="1055" stroke="#8A929B" stroke-width="1.5"/>
+<text x="1664" y="1037" font-family="Arial" font-size="19px" fill="#B5122B" font-weight="bold" text-anchor="start">1.9</text>
+<text x="1732" y="1037" font-family="Arial" font-size="20px" fill="#24282D" font-weight="bold" text-anchor="start">Cierre y transferencia</text>
+<text x="1663" y="1084" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.9.1</text>
+<text x="1750" y="1084" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Transferir plataforma, contenidos y métricas</text>
+<text x="1663" y="1105" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.9.2</text>
+<text x="1750" y="1105" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Aceptar entregables y cerrar el proyecto</text>
+<text x="1663" y="1126" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.9.3</text>
+<text x="1750" y="1126" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Proponer hoja de ruta de fase siguiente</text>
+<rect x="1640" y="1231" width="1030" height="189" fill="#FFFFFF" stroke="#B5122B" stroke-width="3"/>
+<path d="M 1664 1231 V 1215 H 1840 V 1231" fill="#F8E9EC" stroke="#B5122B" stroke-width="2"/>
+<text x="1676" y="1236" font-family="Arial" font-size="14px" fill="#B5122B" font-weight="bold" text-anchor="start">«WBS»</text>
+<rect x="1641" y="1232" width="1028" height="53" fill="#F8E9EC"/>
+<line x1="1640" y1="1285" x2="2670" y2="1285" stroke="#B5122B" stroke-width="1.5"/>
+<text x="1664" y="1267" font-family="Arial" font-size="19px" fill="#B5122B" font-weight="bold" text-anchor="start">1.10</text>
+<text x="1732" y="1267" font-family="Arial" font-size="20px" fill="#24282D" font-weight="bold" text-anchor="start">Integración del proyecto</text>
+<rect x="2494" y="1245" width="150" height="28" rx="12" fill="#B5122B"/>
+<text x="2569" y="1264" font-family="Arial" font-size="13px" fill="#FFFFFF" font-weight="bold" text-anchor="middle">TRANSVERSAL</text>
+<text x="1663" y="1314" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.10.1</text>
+<text x="1750" y="1314" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Coordinar reuniones interáreas y registrar acuerdos</text>
+<text x="1663" y="1335" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.10.2</text>
+<text x="1750" y="1335" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Mantener dependencias e interfaces entre paquetes</text>
+<text x="1663" y="1356" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.10.3</text>
+<text x="1750" y="1356" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Evaluar impactos integrados de cambios y decisiones</text>
+<text x="1663" y="1377" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.10.4</text>
+<text x="1750" y="1377" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Revisar coherencia y aceptar entregables entre áreas</text>
+<text x="1663" y="1398" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">1.10.5</text>
+<text x="1750" y="1398" font-family="Arial" font-size="17px" fill="#24282D" font-weight="normal" text-anchor="start">Consolidar resultados de piloto y transferencia final</text>
+<rect x="2740" y="770" width="220" height="132" rx="7" fill="#FFFFFF" stroke="#B5122B" stroke-width="2"/>
+<text x="2754" y="797" font-family="Arial" font-size="15px" fill="#B5122B" font-weight="bold" text-anchor="start">Se coordina</text>
+<text x="2754" y="819" font-family="Arial" font-size="15px" fill="#24282D" font-weight="normal" text-anchor="start">repetidamente con</text>
+<text x="2754" y="841" font-family="Arial" font-size="15px" fill="#24282D" font-weight="normal" text-anchor="start">las ramas 1.1-1.9</text>
+<text x="2754" y="863" font-family="Arial" font-size="15px" fill="#24282D" font-weight="normal" text-anchor="start">durante todo el</text>
+<text x="2754" y="885" font-family="Arial" font-size="15px" fill="#24282D" font-weight="normal" text-anchor="start">ciclo del proyecto.</text>
+<text x="155" y="1675" font-family="Arial" font-size="16px" fill="#68707A" font-weight="normal" text-anchor="start">La posición final de 1.10 ordena la WBS; no indica que la integración empiece después del cierre.</text>
+</svg>

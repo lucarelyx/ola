@@ -2,76 +2,99 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { useStudentProfile } from "@/components/profile/profile-provider";
 import { Icon } from "@/components/ui/icon";
 import { publicAsset } from "@/lib/public-asset";
 
 const questions = [
   {
+    field: "nationality",
     label: "¿Cuál es tu nacionalidad?",
-    help: "Así podemos orientarte hacia la información que más te puede servir.",
-    options: ["Peruana", "Colombiana", "Mexicana", "Argentina", "Chilena", "Otra nacionalidad"],
+    help: "Usaremos esta respuesta como contexto para organizar la información.",
+    options: ["Argentina", "Bolivia", "Brasil", "Chile", "Colombia", "Ecuador", "España", "Estados Unidos", "Francia", "Italia", "México", "Perú", "Portugal", "Venezuela", "Otra nacionalidad", "Prefiero no indicarla"],
   },
   {
+    field: "arrival",
     label: "¿Cuándo llegas a Barcelona?",
     help: "Tu momento de llegada nos ayuda a ordenar los primeros pasos.",
     options: ["Ya estoy en Barcelona", "En las próximas semanas", "En 1–3 meses", "Más adelante"],
   },
   {
+    field: "situation",
     label: "¿Cuál es tu situación migratoria?",
     help: "Elige lo que mejor describe tu situación. Siempre puedes cambiarlo.",
-    options: ["Estancia por estudios", "Ciudadanía de la Unión Europea", "Estoy revisando mi situación", "Otra situación"],
+    options: ["Estancia por estudios", "Ciudadanía de la Unión Europea", "Estoy revisando mi situación", "Otra situación", "Prefiero no indicarla"],
   },
   {
+    field: "housing",
     label: "¿Ya tienes alojamiento?",
     help: "Un lugar donde vivir también puede influir en otros trámites.",
-    options: ["Sí, tengo alojamiento", "Estoy buscando", "Tengo alojamiento temporal"],
+    options: ["Sí, ya tengo alojamiento", "Estoy buscando alojamiento", "Tengo alojamiento temporal", "Prefiero no indicarlo"],
   },
   {
+    field: "nie",
     label: "¿Tienes NIE?",
     help: "Recuerda: el NIE es un número, no una tarjeta física.",
-    options: ["Sí, ya lo tengo", "No todavía", "No estoy segura"],
+    options: ["Sí, ya tengo el número", "Todavía no", "No lo sé", "Prefiero no indicarlo"],
   },
   {
+    field: "tie",
     label: "¿Tienes TIE?",
     help: "La TIE es una tarjeta física para acreditar tu situación administrativa.",
-    options: ["Sí, ya la tengo", "No, está pendiente", "No aplica a mi situación", "No estoy segura"],
+    options: ["Sí, ya tengo la tarjeta", "Todavía no", "No aplica a mi situación", "No lo sé", "Prefiero no indicarlo"],
   },
   {
-    label: "¿Estás empadronada en Barcelona?",
-    help: "El padrón acredita el domicilio municipal. Puedes revisarlo más adelante.",
-    options: ["Sí, ya estoy empadronada", "No, está pendiente", "No estoy segura"],
+    field: "padron",
+    label: "¿Tienes el padrón de Barcelona?",
+    help: "El padrón registra tu domicilio en el municipio. Puedes revisar este dato más adelante.",
+    options: ["Sí, ya tengo el padrón", "Todavía no", "No lo sé", "Prefiero no indicarlo"],
   },
-];
+] as const;
 
-const initialAnswers = [
-  "Peruana",
-  "Ya estoy en Barcelona",
-  "Estancia por estudios",
-  "Sí, tengo alojamiento",
-  "Sí, ya lo tengo",
-  "No, está pendiente",
-  "No, está pendiente",
-];
+const emptyAnswers = { nationality: "", arrival: "", situation: "", housing: "", nie: "", tie: "", padron: "" };
 
 export default function OnboardingPage() {
   const [step, setStep] = useState(0);
-  const [answers, setAnswers] = useState(initialAnswers);
+  const [answers, setAnswers] = useState(emptyAnswers);
+  const [nationalityOther, setNationalityOther] = useState("");
+  const { profile, ready, saveProfile } = useStudentProfile();
   const question = questions[step];
   const finished = step >= questions.length;
 
+  useEffect(() => {
+    if (!ready) return;
+    setAnswers({
+      nationality: profile.nationality,
+      arrival: profile.arrival,
+      situation: profile.situation,
+      housing: profile.housing,
+      nie: profile.nie,
+      tie: profile.tie,
+      padron: profile.padron,
+    });
+    setNationalityOther(profile.nationalityOther);
+  }, [profile, ready]);
+
   function setAnswer(value: string) {
-    setAnswers((current) => current.map((answer, index) => index === step ? value : answer));
+    setAnswers((current) => ({ ...current, [question.field]: value }));
   }
 
+  const canContinue = !finished && ready && Boolean(answers[question.field]) && !(question.field === "nationality" && answers.nationality === "Otra nacionalidad" && !nationalityOther.trim());
+
   function continueOnboarding() {
+    if (!canContinue) return;
+    if (step === questions.length - 1) saveProfile({ ...answers, nationalityOther: nationalityOther.trim() });
     setStep((current) => Math.min(current + 1, questions.length));
   }
+
+  const nationalityLabel = answers.nationality === "Otra nacionalidad" ? nationalityOther || answers.nationality : answers.nationality;
+  const statusLabel = (value: string, positive: string) => value.startsWith("Sí") ? positive : value === "Todavía no" ? "Pendiente" : value || "Sin indicar";
 
   return (
     <main className="onboarding-page">
       <header className="onboarding-header">
-        <Link href="/" className="landing-brand"><Image src={publicAsset("/brand/ola-icono-app.svg")} width={38} height={38} alt="" /><span>ola</span></Link>
+        <Link href="/" className="landing-brand"><Image src={publicAsset("/brand/ola-icono-app.svg")} width={38} height={38} alt="" /><span>OLÁ</span></Link>
         <Link href="/" className="onboarding-exit"><Icon name="close" size={19} /><span>Salir</span></Link>
       </header>
       <div className="onboarding-layout">
@@ -79,8 +102,8 @@ export default function OnboardingPage() {
           <div className="onboarding-aside-top"><span className="onboarding-star">✳</span><span>UN BUEN COMIENZO</span></div>
           <h1>Tu camino empieza <span>aquí.</span></h1>
           <p>Responde unas preguntas y prepararemos un punto de partida para tu nueva vida en Barcelona.</p>
-          <div className="onboarding-aside-foot"><Icon name="shield" size={17} /><span>Es una demo. Tus respuestas no se guardan.</span></div>
-          <div className="onboarding-decoration" aria-hidden="true"><span>ola</span><i /></div>
+          <div className="onboarding-aside-foot"><Icon name="shield" size={17} /><span>Al terminar, las respuestas se guardan en este navegador.</span></div>
+          <div className="onboarding-decoration" aria-hidden="true"><span>OLÁ</span><i /></div>
         </aside>
         <section className="onboarding-form-card" aria-live="polite">
           {!finished ? (
@@ -91,29 +114,41 @@ export default function OnboardingPage() {
               </div>
               <div className="onboarding-progress-track"><span style={{ width: (((step + 1) / questions.length) * 100) + "%" }} /></div>
               <div className="question-heading"><h2>{question.label}</h2><p>{question.help}</p></div>
-              <div className="answer-grid">
-                {question.options.map((option, index) => {
-                  const selected = answers[step] === option;
-                  return (
-                    <button
-                      className={"answer-option" + (selected ? " selected" : "")}
-                      type="button"
-                      key={option}
-                      onClick={() => setAnswer(option)}
-                      aria-pressed={selected}
-                    >
-                      <span className="answer-option-index">{String.fromCharCode(65 + index)}</span>
-                      <span>{option}</span>
-                      <span className="answer-radio">{selected && <i />}</span>
-                    </button>
-                  );
-                })}
-              </div>
+              {question.field === "nationality" ? (
+                <div className="answer-grid">
+                  <label className="sr-only" htmlFor="nationality">Selecciona tu nacionalidad</label>
+                  <select id="nationality" className="answer-select" value={answers.nationality} onChange={(event) => setAnswer(event.target.value)} disabled={!ready}>
+                    <option value="">Elige una opción</option>
+                    {question.options.map((option) => <option key={option} value={option}>{option}</option>)}
+                  </select>
+                  {answers.nationality === "Otra nacionalidad" && <input className="answer-other" value={nationalityOther} onChange={(event) => setNationalityOther(event.target.value)} placeholder="Escribe tu nacionalidad" aria-label="Escribe tu nacionalidad" />}
+                </div>
+              ) : (
+                <div className="answer-grid">
+                  {question.options.map((option, index) => {
+                    const selected = answers[question.field] === option;
+                    return (
+                      <button
+                        className={"answer-option" + (selected ? " selected" : "")}
+                        type="button"
+                        key={option}
+                        onClick={() => setAnswer(option)}
+                        disabled={!ready}
+                        aria-pressed={selected}
+                      >
+                        <span className="answer-option-index">{String.fromCharCode(65 + index)}</span>
+                        <span>{option}</span>
+                        <span className="answer-radio">{selected && <i />}</span>
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
               <div className="onboarding-form-footer">
                 <button className="button button-back" type="button" onClick={() => setStep((current) => Math.max(current - 1, 0))} disabled={step === 0}>
                   <Icon name="arrow-left" size={17} /> Anterior
                 </button>
-                <button className="button button-blue" type="button" onClick={continueOnboarding}>
+                <button className="button button-blue" type="button" onClick={continueOnboarding} disabled={!canContinue}>
                   Continuar <Icon name="arrow-right" size={17} />
                 </button>
               </div>
@@ -123,27 +158,28 @@ export default function OnboardingPage() {
               <div className="finished-icon"><Icon name="check" size={26} /></div>
               <p className="section-kicker">TU PUNTO DE PARTIDA</p>
               <h2>Ya tenemos el mapa.<br /><span>El camino lo haces tú.</span></h2>
-              <p className="finished-copy">Tu perfil de demostración está listo. Hemos marcado la TIE y el empadronamiento como próximos pasos.</p>
+              <p className="finished-copy">El dashboard y el checklist ya reflejan estas respuestas. Se conservarán en este navegador.</p>
               <div className="finished-summary">
-                <div><span>NACIONALIDAD</span><strong>{answers[0]}</strong></div>
-                <div><span>ALOJAMIENTO</span><strong>{answers[3]}</strong></div>
-                <div><span>NIE</span><strong>{answers[4].startsWith("Sí") ? "Lo tienes" : "Por revisar"}</strong></div>
-                <div><span>TIE</span><strong>{answers[5].startsWith("Sí") ? "La tienes" : "Pendiente"}</strong></div>
-                <div><span>EMPADRONAMIENTO</span><strong>{answers[6].startsWith("Sí") ? "Completado" : "Pendiente"}</strong></div>
+                <div><span>NACIONALIDAD</span><strong>{nationalityLabel || "Sin indicar"}</strong></div>
+                <div><span>LLEGADA</span><strong>{answers.arrival || "Sin indicar"}</strong></div>
+                <div><span>ALOJAMIENTO</span><strong>{answers.housing || "Sin indicar"}</strong></div>
+                <div><span>NIE</span><strong>{statusLabel(answers.nie, "Número indicado")}</strong></div>
+                <div><span>TIE</span><strong>{statusLabel(answers.tie, "Tarjeta indicada")}</strong></div>
+                <div><span>PADRÓN</span><strong>{statusLabel(answers.padron, "Indicado como completado")}</strong></div>
               </div>
               <div className="onboarding-form-footer">
                 <button className="button button-back" type="button" onClick={() => setStep(questions.length - 1)}>
                   <Icon name="arrow-left" size={17} /> Revisar respuestas
                 </button>
                 <Link className="button button-blue" href="/dashboard">
-                  Ir a mi dashboard <Icon name="arrow-right" size={17} />
+                  Ir a Inicio <Icon name="arrow-right" size={17} />
                 </Link>
               </div>
             </div>
           )}
         </section>
       </div>
-      <footer className="onboarding-footer"><span>OLA · TE ACOMPAÑA EN BARCELONA</span><span>Hecho para empezar con calma <b>✳</b></span></footer>
+      <footer className="onboarding-footer"><span>OLÁ · TE ACOMPAÑA EN BARCELONA</span><span>Hecho para empezar con calma <b>✳</b></span></footer>
     </main>
   );
 }

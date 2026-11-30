@@ -14,7 +14,7 @@ export default function GuidesPage() {
         </div>
         <Link href="/buscar" className="button button-outline"><Icon name="search" size={17} /> Buscar una guía</Link>
       </section>
-      <div className="guides-meta"><span><strong>06</strong> GUÍAS DE DEMOSTRACIÓN</span><span><Icon name="shield" size={15} /> Fuentes oficiales enlazadas</span></div>
+      <div className="guides-meta"><span><strong>{String(guides.length).padStart(2, "0")}</strong> GUÍAS DE ORIENTACIÓN</span><span><Icon name="shield" size={15} /> Fuentes oficiales enlazadas</span></div>
       <div className="guide-grid">
         {guides.map((guide) => <GuideCard guide={guide} key={guide.slug} />)}
       </div>

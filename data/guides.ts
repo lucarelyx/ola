@@ -67,7 +67,7 @@ export const guides: Guide[] = [
     slug: "tie",
     title: "Tarjeta TIE",
     category: "Identificación",
-    summary: "Prepara la solicitud de tu tarjeta de identidad de extranjero.",
+    summary: "Comprueba si te corresponde y organiza la cita, el formulario y el pago.",
     icon: "shield",
     tone: "orange",
     purpose:
@@ -78,18 +78,21 @@ export const guides: Guide[] = [
       "La documentación concreta cambia según sea una primera expedición, renovación o duplicado. Confirma el supuesto antes de acudir.",
     ],
     documents: [
-      "La Policía publica una relación de documentos por tipo de solicitud.",
-      "Comprueba el impreso, la cita, la fotografía y los justificantes que correspondan a tu autorización. Lista exacta para tu caso: pendiente de validación.",
+      "Formulario EX-17 cumplimentado y firmado. La Policía lo incluye en la lista para la tarjeta de estudiante.",
+      "Justificante del pago de la tasa 790, código 012. Selecciona el concepto correspondiente a tu trámite.",
+      "Lleva pasaporte o documento de identidad y la resolución o autorización relacionada con la tarjeta. Confirma en la ficha oficial si tu caso requiere fotografía u otro justificante adicional.",
+      "Confirmación de la cita para toma de huellas y expedición de tarjeta.",
     ],
     steps: [
-      "Comprueba la duración y las condiciones de tu autorización de estancia por estudios.",
-      "Consulta la información oficial y solicita la cita para la expedición de TIE en Barcelona.",
-      "Prepara solo los documentos indicados para tu tipo de solicitud y acude personalmente.",
+      "Comprueba que tu autorización de estancia por estudios supera seis meses y si se trata de una primera expedición o una renovación.",
+      "Solicita la cita previa y elige la opción de Policía para toma de huellas y expedición de tarjeta.",
+      "Completa el EX-17 y paga la tasa 790-012 del concepto correcto. La cuantía varía según el tipo de tarjeta.",
+      "Revisa la ficha oficial para estudiantes, prepara la documentación aplicable y acude personalmente a la oficina indicada en la cita.",
     ],
     responsible: "Policía Nacional · Unidad de Documentación de Barcelona.",
     timing:
       "La Policía indica un plazo de un mes desde la entrada en España o desde la concesión de la autorización, según el supuesto, para estancias superiores a seis meses.",
-    cost: "La tasa depende del trámite. Importe vigente: pendiente de validación.",
+    cost: "La Policía publica 16,08 € para la TIE que documenta la primera concesión de estancia o residencia (tarifa consultada en septiembre de 2026). Comprueba el importe al rellenar la tasa.",
     commonMistakes: [
       "Confundir el número NIE con la tarjeta TIE.",
       "Elegir una cita distinta a expedición o toma de huellas.",
@@ -98,12 +101,16 @@ export const guides: Guide[] = [
     keywords: ["huellas", "cita", "policía", "tarjeta de identidad", "estancia estudios"],
     sources: [
       {
-        label: "Policía Nacional · documentación de personas extranjeras",
-        href: "https://www.policia.es/_es/extranjeria_extranjeros.php",
+        label: "Policía Nacional · tarjeta de estudiantes (EX-17)",
+        href: "https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tramite_tarjetaestudiantesextranjeros_inicial_renovacion.php",
       },
       {
         label: "Cita previa de extranjería",
         href: "https://icp.administracionelectronica.gob.es/icpplus/index.html",
+      },
+      {
+        label: "Policía Nacional · tasa 790, código 012",
+        href: "https://sede.policia.gob.es/Tasa790_012/",
       },
     ],
   },
@@ -143,7 +150,7 @@ export const guides: Guide[] = [
     sources: [
       {
         label: "Ajuntament de Barcelona · alta en el padrón",
-        href: "https://seuelectronica.ajuntament.barcelona.cat/APPS/portaltramits/es/ciudadano/descripcio/T135i/default.html",
+        href: "https://seuelectronica.ajuntament.barcelona.cat/APPS/portaltramits/es/ciudadano/descripcio/T135i/PTCIU.html",
       },
     ],
   },
@@ -270,6 +277,94 @@ export const guides: Guide[] = [
       {
         label: "Ajuntament de Barcelona · información de vivienda",
         href: "https://www.habitatge.barcelona/es",
+      },
+    ],
+  },
+  {
+    slug: "cuenta-bancaria",
+    title: "Cuenta bancaria",
+    category: "Vida en Barcelona",
+    summary: "Compara condiciones y confirma qué documentación acepta cada entidad antes de solicitar una cuenta.",
+    icon: "building",
+    tone: "blue",
+    purpose: "Una cuenta puede facilitar pagos y gestiones cotidianas. Las condiciones, comisiones y documentos dependen de la entidad y de tu situación de residencia.",
+    requirements: [
+      "El banco debe identificarte y puede pedir documentación adicional para cumplir sus obligaciones de prevención del blanqueo de capitales.",
+      "El Banco de España indica documentos distintos según el caso: por ejemplo, pasaporte o documento nacional y NIE para ciudadanía de la UE, o TIE para personas de fuera de la UE.",
+      "Si no tienes residencia, pregunta de antemano qué justificante de no residencia acepta la entidad.",
+    ],
+    documents: [
+      "Documento de identidad vigente; consulta qué acepta la entidad para tu situación.",
+      "NIE o TIE, si corresponde a tu caso y a la cuenta solicitada.",
+      "La entidad podría pedir justificante de domicilio, ingresos u origen de los fondos. Confirma la lista antes de ir.",
+    ],
+    steps: [
+      "Compara varias entidades: comisiones, tarjeta, transferencias, requisitos y atención en un idioma que te resulte cómodo.",
+      "Pregunta si tramitan cuentas para personas residentes o no residentes y qué documentación exacta debes presentar.",
+      "Lee la información precontractual y confirma todas las comisiones antes de firmar.",
+      "Si no consigues una cuenta habitual, pregunta si puedes solicitar una cuenta de pago básica.",
+    ],
+    responsible: "Cada entidad financiera; Banco de España para orientación a clientes.",
+    timing: "Depende de la entidad y de que aportes la documentación solicitada.",
+    cost: "Las comisiones varían según la cuenta. Revisa las condiciones antes de contratar.",
+    commonMistakes: [
+      "Dar por hecho que todas las entidades aceptan los mismos documentos.",
+      "No comprobar comisiones, requisitos de saldo mínimo o condiciones de gratuidad.",
+      "No guardar una copia del contrato y la información precontractual.",
+    ],
+    keywords: ["banco", "cuenta", "IBAN", "comisiones", "no residente", "cuenta básica"],
+    sources: [
+      {
+        label: "Banco de España · documentos para abrir una cuenta",
+        href: "https://clientebancario.bde.es/pcb/es/blog/cuales-son-los-tramites-para-abrir-una-cuenta-.html",
+      },
+      {
+        label: "Banco de España · solicitud de cuenta de pago",
+        href: "https://clientebancario.bde.es/pcb/es/blog/solicitud-de-apertura-de-cuentas-de-pago.html",
+      },
+    ],
+  },
+  {
+    slug: "linea-movil",
+    title: "Línea móvil y tarjeta SIM",
+    category: "Vida en Barcelona",
+    summary: "Elige una tarifa según tu estancia, cobertura y uso; revisa sus condiciones antes de contratar.",
+    icon: "user",
+    tone: "purple",
+    purpose: "Una línea local puede ayudarte con llamadas, mapas, trámites y códigos de verificación. Puedes comparar prepago y contrato según cuánto tiempo estarás y cómo usarás los datos.",
+    requirements: [
+      "La cobertura móvil varía según el operador y la zona. Comprueba la cobertura donde vivirás y estudiarás.",
+      "Las condiciones de alta, identificación y pago dependen del operador y de la modalidad contratada.",
+      "Revisa precio, datos, llamadas internacionales, roaming, permanencia y cómo cancelar el servicio.",
+    ],
+    documents: [
+      "Documento de identidad vigente que acepte el operador para la modalidad elegida; confírmalo antes de contratar.",
+      "Medio de pago para la tarifa o recargas, según las condiciones del operador.",
+      "Guarda el contrato o las condiciones de la tarifa y el comprobante de alta.",
+    ],
+    steps: [
+      "Calcula cuántos datos necesitas y si llamarás con frecuencia a otros países.",
+      "Compara tarifas prepago y de contrato, incluidos el coste de alta, recargas, roaming y posibles permanencias.",
+      "Comprueba la cobertura en Barcelona y en los lugares donde estarás con más frecuencia.",
+      "Antes de aceptar, revisa el contrato y guarda el comprobante. En prepago, comprueba cómo consultar saldo y recargar.",
+    ],
+    responsible: "Operadores de telefonía móvil; Oficina de Atención al Usuario de Telecomunicaciones para derechos y consultas.",
+    timing: "El plazo de activación lo establece cada operador y debe constar en sus condiciones.",
+    cost: "Depende de la tarifa y el operador. Consulta el precio total y las condiciones vigentes antes de contratar.",
+    commonMistakes: [
+      "Elegir solo por el precio promocional sin revisar cuándo termina la oferta.",
+      "No comprobar cobertura, roaming o llamadas internacionales.",
+      "No guardar las condiciones ni revisar cómo cancelar o cambiar de tarifa.",
+    ],
+    keywords: ["móvil", "SIM", "prepago", "teléfono", "datos", "roaming", "cobertura"],
+    sources: [
+      {
+        label: "Oficina de Atención al Usuario de Telecomunicaciones · telefonía móvil",
+        href: "https://usuariosteleco.digital.gob.es/derechos-usuario/telefonia-movil",
+      },
+      {
+        label: "Usuarios Teleco · derechos del usuario",
+        href: "https://usuariosteleco.digital.gob.es/derechos-usuario",
       },
     ],
   },

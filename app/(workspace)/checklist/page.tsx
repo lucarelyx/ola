@@ -24,9 +24,9 @@ export default function ChecklistPage() {
     <div className="page-stack">
       <section className="checklist-summary">
         <div className="checklist-summary-copy">
-          <p className="section-kicker">TU RUTA PERSONAL <span className="demo-chip">DEMO</span></p>
+          <p className="section-kicker">CHECKLIST DE PASOS</p>
           <h2>Cada paso cuenta.</h2>
-          <p>Marca lo que ya has hecho. Tu progreso se actualiza al momento.</p>
+          <p>Aquí marcas tus avances. Abre «Ver guía» si necesitas instrucciones para un paso.</p>
         </div>
         <div className="checklist-score">
           <strong>{progress}<small>%</small></strong>
@@ -68,7 +68,7 @@ export default function ChecklistPage() {
       )) : (
         <div className="empty-state"><span><Icon name={filter === "Completados" ? "check" : "sparkles"} size={22} /></span><h3>{filter === "Completados" ? "Todavía no hay pasos completados" : "¡Tu ruta está al día!"}</h3><p>{filter === "Completados" ? "Cuando marques un paso, aparecerá aquí." : "Has terminado todos los pasos de esta demo."}</p></div>
       )}
-      <div className="checklist-footnote"><Icon name="circle-help" size={17} /><span>Este checklist es una demostración y se reinicia al recargar la página.</span></div>
+      <div className="checklist-footnote"><Icon name="circle-help" size={17} /><span>Tu progreso se guarda en este navegador. No se sincroniza con otros dispositivos.</span></div>
     </div>
   );
 }

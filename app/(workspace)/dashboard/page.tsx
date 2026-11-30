@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useChecklist } from "@/components/checklist/checklist-provider";
+import { useStudentProfile } from "@/components/profile/profile-provider";
 import { GuideCard } from "@/components/tramites/guide-card";
 import { Icon } from "@/components/ui/icon";
 import { guides } from "@/data/guides";
@@ -9,17 +10,25 @@ import { tasks } from "@/data/tasks";
 
 export default function DashboardPage() {
   const { completed } = useChecklist();
+  const { profile } = useStudentProfile();
   const progress = Math.round((completed.size / tasks.length) * 100);
   const nextTasks = tasks.filter((task) => !completed.has(task.id)).slice(0, 3);
-  const recommendedGuides = guides.filter((guide) => ["tie", "empadronamiento", "tarjeta-sanitaria"].includes(guide.slug));
+  const nextTask = nextTasks[0];
+  const recommendedGuides = guides.filter((guide) => ["tie", "empadronamiento", "tarjeta-sanitaria", "cuenta-bancaria", "linea-movil"].includes(guide.slug));
+  const nationality = profile.nationality === "Otra nacionalidad" ? profile.nationalityOther || "Otra nacionalidad" : profile.nationality || "Sin indicar";
+  const arrivalMessage = profile.arrival === "Ya estoy en Barcelona"
+    ? "Barcelona ya es tu casa. Vamos con lo que sigue."
+    : profile.arrival
+      ? "Prepara tu llegada a Barcelona, paso a paso."
+      : "Completa tu punto de partida para organizar tu ruta.";
 
   return (
     <div className="page-stack">
       <section className="dashboard-welcome">
         <div>
-          <div className="section-kicker">TU PROCESO, PASO A PASO <span className="demo-chip">PERFIL DEMO</span></div>
-          <h2>¡Hola, Camila! <span className="hello-spark">✳</span></h2>
-          <p>Barcelona ya es tu casa. Vamos con lo que sigue.</p>
+          <div className="section-kicker">TU PROCESO, PASO A PASO</div>
+          <h2>¡Hola! <span className="hello-spark">✳</span></h2>
+          <p>{arrivalMessage}</p>
         </div>
         <div className="welcome-location"><Icon name="map-pin" size={17} /><span>Barcelona, España</span></div>
       </section>
@@ -27,9 +36,9 @@ export default function DashboardPage() {
       <section className="dashboard-hero">
         <div className="dashboard-hero-copy">
           <div className="dashboard-hero-label"><span /> TU RUTA DE LLEGADA</div>
-          <h3>Tu nueva etapa<br />ya está en marcha.</h3>
-          <p>Ya tienes dos pasos listos. El siguiente: revisar tu TIE con calma.</p>
-          <Link href="/tramites/tie" className="button button-white button-hero">Ver mi siguiente paso <Icon name="arrow-right" size={17} /></Link>
+          <h3>Tu ruta<br />empieza aquí.</h3>
+          <p>{nextTask ? "Tu siguiente paso: " + nextTask.title + "." : "Has completado todos los pasos de tu ruta."}</p>
+          <Link href={nextTask ? "/tramites/" + nextTask.guideSlug : "/checklist"} className="button button-white button-hero">{nextTask ? "Ver la guía" : "Revisar checklist"} <Icon name="arrow-right" size={17} /></Link>
         </div>
         <div className="dashboard-progress-block">
           <div className="progress-ring" style={{ "--progress": progress + "%" } as React.CSSProperties}>
@@ -66,16 +75,17 @@ export default function DashboardPage() {
         <section className="panel profile-panel">
           <div className="panel-heading">
             <div><p className="section-kicker">TU PUNTO DE PARTIDA</p><h3>Así va tu llegada</h3></div>
-            <div className="profile-mini-avatar">CM</div>
+            <div className="profile-mini-avatar"><Icon name="user" size={17} /></div>
           </div>
           <div className="profile-facts">
-            <div><span>NACIONALIDAD</span><strong><Icon name="globe" size={15} /> Peruana</strong></div>
-            <div><span>ESTUDIOS</span><strong><Icon name="book" size={15} /> Máster</strong></div>
-            <div><span>ALOJAMIENTO</span><strong><i className="fact-status fact-status-ready" /> Confirmado</strong></div>
-            <div><span>NIE / TIE</span><strong><i className="fact-status fact-status-mixed" /> NIE listo · TIE pendiente</strong></div>
-            <div><span>PADRÓN</span><strong><i className="fact-status fact-status-pending" /> Pendiente</strong></div>
+            <div><span>PAÍS DE NACIONALIDAD</span><strong><Icon name="globe" size={15} /> {nationality}</strong></div>
+            <div><span>SITUACIÓN</span><strong><Icon name="book" size={15} /> {profile.situation || "Sin indicar"}</strong></div>
+            <div><span>ALOJAMIENTO</span><strong><i className={"fact-status " + (profile.housing.startsWith("Sí") ? "fact-status-ready" : "fact-status-pending")} /> {profile.housing || "Sin indicar"}</strong></div>
+            <div><span>NIE</span><strong><i className={"fact-status " + (profile.nie.startsWith("Sí") ? "fact-status-ready" : "fact-status-pending")} /> {profile.nie || "Sin indicar"}</strong></div>
+            <div><span>TIE</span><strong><i className={"fact-status " + (profile.tie.startsWith("Sí") ? "fact-status-ready" : "fact-status-pending")} /> {profile.tie || "Sin indicar"}</strong></div>
+            <div><span>PADRÓN</span><strong><i className={"fact-status " + (profile.padron.startsWith("Sí") ? "fact-status-ready" : "fact-status-pending")} /> {profile.padron || "Sin indicar"}</strong></div>
           </div>
-          <Link className="profile-panel-link" href="/onboarding">Revisar mi punto de partida <Icon name="arrow-up-right" size={16} /></Link>
+          <Link className="profile-panel-link" href="/onboarding">Editar mis respuestas <Icon name="arrow-up-right" size={16} /></Link>
         </section>
       </div>
 

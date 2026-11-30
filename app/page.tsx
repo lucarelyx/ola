@@ -13,9 +13,9 @@ export default function Home() {
   return (
     <main className="landing">
       <header className="landing-header">
-        <Link href="/" className="landing-brand" aria-label="OLA inicio">
+        <Link href="/" className="landing-brand" aria-label="OLÁ inicio">
           <Image src={publicAsset("/brand/ola-icono-app.svg")} width={40} height={40} alt="" priority />
-          <span>ola</span>
+          <span>OLÁ</span>
         </Link>
         <nav className="landing-nav" aria-label="Secciones">
           <a href="#como-funciona">Cómo funciona</a>
@@ -34,7 +34,7 @@ export default function Home() {
           <div className="eyebrow-pill"><span className="eyebrow-mark" /> TU VIDA NUEVA, CON MÁS CLARIDAD</div>
           <h1>Tu nueva vida en Barcelona <span>empieza con claridad.</span></h1>
           <p className="hero-description">
-            Los primeros pasos en otro país pueden ser mucho. OLA te ayuda a ordenar tus trámites, entender qué necesitas y sentirte en casa, paso a paso.
+            Los primeros pasos en otro país pueden ser mucho. OLÁ te ayuda a ordenar tus trámites, entender qué necesitas y sentirte en casa, paso a paso.
           </p>
           <div className="hero-actions">
             <Link className="button button-blue" href="/onboarding">
@@ -45,36 +45,36 @@ export default function Home() {
             </Link>
           </div>
           <div className="hero-note">
-            <div className="avatar-stack"><span>CM</span><span>+</span></div>
+            <div className="avatar-stack"><span>OL</span><span>+</span></div>
             <span>Una guía cercana para empezar con buen pie.</span>
           </div>
         </div>
 
-        <div className="hero-visual" aria-label="Vista previa del panel de progreso de OLA">
+        <div className="hero-visual" aria-label="Vista previa del panel de progreso de OLÁ">
           <div className="hero-sun" />
           <div className="hero-scribble hero-scribble-one" />
           <div className="hero-scribble hero-scribble-two" />
           <div className="preview-card">
-            <div className="preview-topline"><span>MI RUTA EN BARCELONA</span><span className="preview-live"><i /> EN MARCHA</span></div>
+            <div className="preview-topline"><span>MI RUTA EN BARCELONA</span><span className="preview-live"><i /> A TU RITMO</span></div>
             <div className="preview-title-row">
-              <div><p>¡Hola, Camila!</p><span>Todo empieza a tomar forma.</span></div>
-              <div className="preview-avatar">CM</div>
+              <div><p>Tu ruta empieza aquí</p><span>Todo empieza a tomar forma.</span></div>
+              <div className="preview-avatar"><Icon name="user" size={17} /></div>
             </div>
             <div className="preview-progress-card">
-              <div className="preview-progress-copy"><span>Tu progreso</span><strong>33%</strong></div>
-              <div className="progress-track"><span style={{ width: "33%" }} /></div>
-              <div className="preview-progress-foot"><span>2 de 6 pasos listos</span><Icon name="arrow-up-right" size={16} /></div>
+              <div className="preview-progress-copy"><span>Tu progreso</span><strong>0%</strong></div>
+              <div className="progress-track"><span style={{ width: "0%" }} /></div>
+              <div className="preview-progress-foot"><span>Tu ruta se adapta a tus respuestas</span><Icon name="arrow-up-right" size={16} /></div>
             </div>
             <div className="preview-list-label">TU SIGUIENTE PASO <span>HOY</span></div>
             <div className="preview-task">
               <div className="preview-task-icon"><Icon name="shield" size={18} /></div>
-              <div><strong>Revisa tu TIE</strong><span>Una guía clara para empezar</span></div>
+              <div><strong>Completa tu punto de partida</strong><span>Organiza lo que necesitas</span></div>
               <Icon name="chevron-right" size={18} />
             </div>
             <div className="preview-task preview-task-muted">
-              <div className="preview-task-check"><Icon name="check" size={15} /></div>
-              <div><strong>Confirma tu NIE</strong><span>Listo, buen trabajo</span></div>
-              <span className="ready-tag">HECHO</span>
+              <div className="preview-task-check"><Icon name="book" size={15} /></div>
+              <div><strong>Consulta una guía</strong><span>Información ordenada</span></div>
+              <span className="ready-tag">GUÍA</span>
             </div>
             <div className="preview-footer"><Icon name="map-pin" size={16} /><span>Barcelona se construye paso a paso</span><span className="footer-spark">✳</span></div>
           </div>
@@ -115,7 +115,7 @@ export default function Home() {
         </div>
         <div className="feature-grid">
           <Link href="/tramites" className="feature-card feature-card-blue">
-            <div className="feature-icon"><Icon name="book" size={20} /></div><span className="feature-count">06 GUÍAS</span>
+            <div className="feature-icon"><Icon name="book" size={20} /></div><span className="feature-count">08 GUÍAS</span>
             <h3>Entiende cada trámite</h3><p>Qué es, qué preparar y dónde revisar la información oficial.</p><Icon name="arrow-up-right" size={19} />
           </Link>
           <Link href="/checklist" className="feature-card feature-card-cream">
@@ -135,7 +135,7 @@ export default function Home() {
         <Link className="button button-white" href="/onboarding">Crear mi ruta <Icon name="arrow-right" size={17} /></Link>
         <div className="cta-loop" aria-hidden="true" />
       </section>
-      <footer className="landing-footer"><Link href="/" className="footer-brand">ola</Link><span>Una bienvenida más clara a Barcelona.</span><span>© OLA · Plataforma de demostración</span></footer>
+      <footer className="landing-footer"><Link href="/" className="footer-brand">OLÁ</Link><span>Una bienvenida más clara a Barcelona.</span><span>© OLÁ · De Cero a BCN</span></footer>
     </main>
   );
 }

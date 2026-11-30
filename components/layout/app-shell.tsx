@@ -6,12 +6,12 @@ import { usePathname, useRouter } from "next/navigation";
 import { useEffect } from "react";
 import type { ReactNode } from "react";
 import { ChecklistProvider } from "@/components/checklist/checklist-provider";
+import { useStudentProfile } from "@/components/profile/profile-provider";
 import { Icon } from "@/components/ui/icon";
 import { publicAsset } from "@/lib/public-asset";
 
 const navigation = [
-  { label: "Inicio", href: "/", icon: "home" as const },
-  { label: "Mi dashboard", href: "/dashboard", icon: "dashboard" as const },
+  { label: "Inicio", href: "/dashboard", icon: "home" as const },
   { label: "Trámites", href: "/tramites", icon: "book" as const },
   { label: "Checklist", href: "/checklist", icon: "checklist" as const },
   { label: "Buscador", href: "/buscar", icon: "search" as const },
@@ -25,6 +25,7 @@ function isCurrent(pathname: string, href: string) {
 export function AppShell({ children }: { children: ReactNode }) {
   const pathname = usePathname();
   const router = useRouter();
+  const { profile } = useStudentProfile();
   useEffect(() => {
     function handleShortcut(event: KeyboardEvent) {
       if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
@@ -42,16 +43,16 @@ export function AppShell({ children }: { children: ReactNode }) {
       : pathname === "/checklist"
         ? "Tu checklist"
         : pathname === "/buscar"
-          ? "Buscar en OLA"
+          ? "Buscar en OLÁ"
           : "Tu espacio en Barcelona";
 
   return (
     <ChecklistProvider>
       <div className="app-shell">
         <aside className="sidebar">
-          <Link className="sidebar-brand" href="/" aria-label="OLA, volver al inicio">
+          <Link className="sidebar-brand" href="/" aria-label="OLÁ, volver al inicio">
             <Image src={publicAsset("/brand/ola-icono-app.svg")} width={38} height={38} alt="" priority />
-            <span>ola</span>
+            <span>OLÁ</span>
           </Link>
           <div className="sidebar-section-label">TU ESPACIO</div>
           <nav className="sidebar-nav" aria-label="Navegación principal">
@@ -77,9 +78,8 @@ export function AppShell({ children }: { children: ReactNode }) {
               <span>Tu ruta puede cambiar contigo.</span>
             </div>
             <div className="profile-row">
-              <div className="avatar avatar-small">CM</div>
-              <div className="profile-copy"><strong>Camila M.</strong><span>Estudiante · Perú</span></div>
-              <span className="demo-label">DEMO</span>
+              <div className="avatar avatar-small"><Icon name="user" size={16} /></div>
+              <div className="profile-copy"><strong>Tu perfil</strong><span>{profile.nationality === "Otra nacionalidad" ? profile.nationalityOther || "Otra nacionalidad" : profile.nationality || "Estudiante internacional"}</span></div>
             </div>
           </div>
         </aside>
@@ -95,11 +95,11 @@ export function AppShell({ children }: { children: ReactNode }) {
               <span>Busca una guía, trámite o documento</span>
               <kbd>⌘ K</kbd>
             </Link>
-            <div className="avatar header-avatar">CM</div>
+            <div className="avatar header-avatar"><Icon name="user" size={17} /></div>
           </header>
           <main className="workspace-content">{children}</main>
           <nav className="mobile-nav" aria-label="Navegación móvil">
-            {navigation.filter((item) => item.href !== "/").map((item) => {
+            {navigation.map((item) => {
               const active = isCurrent(pathname, item.href);
               return (
                 <Link
@@ -109,7 +109,7 @@ export function AppShell({ children }: { children: ReactNode }) {
                   aria-current={active ? "page" : undefined}
                 >
                   <Icon name={item.icon} size={19} />
-                  <span>{item.href === "/dashboard" ? "Inicio" : item.label}</span>
+                  <span>{item.label}</span>
                 </Link>
               );
             })}

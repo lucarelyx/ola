@@ -1,4 +1,4 @@
-# OLA · Estudiantes en Barcelona
+# OLÁ · De Cero a BCN
 
 Prototipo visual para acompañar a estudiantes internacionales en sus primeros pasos en Barcelona. Es una demostración de frontend; no incluye backend ni autenticación.
 
@@ -12,17 +12,15 @@ Abre http://localhost:3000.
 
 - / — bienvenida y presentación del producto.
 - /onboarding — cuestionario de siete preguntas y confirmación.
-- /dashboard — progreso, estado del perfil ficticio y próximos pasos.
-- /tramites — seis guías.
-- /tramites/[slug] — detalle de las guías NIE, TIE, empadronamiento, movilidad, tarjeta sanitaria y vivienda.
+- /dashboard — progreso, respuestas del perfil y próximos pasos.
+- /tramites — ocho guías.
+- /tramites/[slug] — guías sobre NIE, TIE, empadronamiento, movilidad, tarjeta sanitaria, vivienda, cuenta bancaria y línea móvil.
 - /checklist — tareas con filtros y progreso temporal.
 - /buscar — búsqueda en guías, documentos y conceptos.
 
 ## Interacciones
 
-El onboarding permite elegir opciones, avanzar, retroceder y revisar el resumen. Las casillas de la checklist se actualizan al instante y el dashboard refleja el progreso mientras la app siga abierta. El buscador filtra al escribir; en el espacio de la aplicación, Cmd/Ctrl + K abre la búsqueda. La barra lateral se transforma en navegación inferior en móvil.
-
-Los cambios son temporales y se pierden al recargar. El perfil de ejemplo usa una estudiante ficticia peruana con alojamiento y NIE confirmados, y TIE y empadronamiento pendientes.
+El onboarding permite elegir opciones, avanzar, retroceder y revisar el resumen. Al terminar, el perfil y el progreso del checklist se guardan en el almacenamiento local del navegador. Siguen ahí al volver a abrir la página en el mismo navegador, pero no se sincronizan entre dispositivos ni se envían a un servidor. El buscador filtra al escribir; en el espacio de la aplicación, Cmd/Ctrl + K abre la búsqueda. La barra lateral se transforma en navegación inferior en móvil.
 
 ## Guías
 
@@ -46,7 +44,7 @@ El workflow de `.github/workflows/deploy-pages.yml` publica la versión estátic
 
        git remote add origin https://github.com/TU_USUARIO/NOMBRE_REPOSITORIO.git
        git add -A
-       git commit -m "Prepare OLA for GitHub Pages"
+       git commit -m "Prepare OLÁ for GitHub Pages"
        git push -u origin main
 
 Cuando termine el workflow, GitHub mostrará el enlace en **Settings → Pages**. Los siguientes pushes a `main` publicarán los cambios automáticamente.
