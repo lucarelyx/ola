@@ -691,3 +691,133 @@ button { color: inherit; }
   .empty-state h3 { font-size: 14px; }
   .empty-state p { font-size: 12px; }
 }
+
+/* Readable type scale across the product */
+body { font-size: 16px; }
+.button { font-size: 14px; }
+.button-small { font-size: 13px; }
+.section-kicker { color: #6f7b8c; font-size: 11px; }
+.landing-nav a, .landing-login, .text-link, .small-link { font-size: 14px; }
+.eyebrow-pill, .onboarding-aside-top, .onboarding-progress-row, .sidebar-section-label,
+.header-eyebrow, .demo-chip, .dashboard-hero-label, .preview-topline, .preview-list-label,
+.trust-strip .trust-intro, .feature-count, .landing-cta p, .finished-summary span,
+.guides-meta, .guide-category, .detail-index, .procedure-list li > span,
+.detail-fact > span, .checklist-group-title, .popular-searches > span {
+  font-size: 12px;
+}
+.hero-note { color: #697487; font-size: 14px; }
+.avatar-stack span { font-size: 10px; }
+.preview-live, .preview-progress-foot, .preview-title-row span, .preview-task span,
+.preview-task-muted span.ready-tag, .preview-footer, .visual-caption,
+.trust-strip > div, .landing-footer, .onboarding-footer, .onboarding-footer span:last-child,
+.onboarding-exit, .onboarding-aside-foot, .onboarding-progress-row,
+.question-heading p, .finished-copy, .finished-summary strong, .sidebar-help p,
+.sidebar-help > span, .profile-copy strong, .profile-copy span, .header-search span,
+.welcome-location, .dashboard-welcome p:not(.section-kicker), .dashboard-hero-copy > p,
+.progress-caption, .progress-link, .next-step-copy span, .profile-facts > div > span,
+.profile-facts strong, .profile-panel-link, .guide-card p, .dashboard-note,
+.checklist-footnote, .search-hint, .all-done p, .page-intro > div > p:last-child,
+.guides-meta > span:last-child, .guides-help p, .back-link,
+.detail-hero > p:not(.section-kicker), .detail-hero-meta span, .detail-prose,
+.detail-list p, .procedure-list p, .mistake-list li, .detail-fact strong,
+.official-card > p:not(.section-kicker), .official-links a, .validation-note p,
+.checklist-summary-copy > p:last-child, .checklist-score span, .tasks-count,
+.task-row-copy p, .task-state, .task-guide-link, .empty-state p,
+.search-intro > p:not(.section-kicker), .search-box input, .popular-searches button {
+  font-size: 12px;
+}
+.preview-progress-copy span, .preview-task strong, .floating-note strong,
+.floating-note div span, .step-card p, .feature-card p, .landing-cta > div:nth-child(2) > span,
+.answer-option > span:nth-child(2), .answer-select, .answer-other,
+.sidebar-link, .header-search kbd, .search-box kbd, .next-step-copy strong,
+.panel-heading h3, .guide-grid .guide-card h3, .guide-card h3,
+.guides-help strong, .detail-section-heading h3, .official-card h3,
+.filter-tabs button, .task-row-copy strong, .empty-state h3 {
+  font-size: 14px;
+}
+.onboarding-form-footer .button, .page-intro > .button, .detail-checklist-link,
+.button-hero { font-size: 13px; }
+.preview-topline, .preview-live, .preview-progress-foot, .preview-list-label,
+.preview-task span, .preview-footer, .visual-caption, .trust-strip .trust-intro,
+.feature-count, .landing-cta p, .finished-summary span, .guides-meta,
+.guide-category, .detail-index, .procedure-list li > span, .detail-fact > span,
+.checklist-group-title, .popular-searches > span { color: #738093; }
+.dashboard-note, .checklist-footnote, .search-hint { color: #687588; }
+.section-kicker { font-size: 12px; }
+.avatar-stack span { font-size: 12px; }
+.mobile-nav-link, .progress-ring span, .answer-option-index, .step-number { font-size: 12px; }
+.step-order { font-size: 12px; }
+.progress-ring small { font-size: 13px; }
+.all-done strong { font-size: 14px; }
+.filter-tabs button { min-height: 38px; }
+
+@media (max-width: 620px) {
+  .hero-description { font-size: 17px; line-height: 1.65; }
+  .hero-note { font-size: 14px; line-height: 1.55; }
+  .eyebrow-pill { font-size: 12px; }
+  .hero-actions .button { font-size: 13px; }
+  .visual-caption { font-size: 12px; }
+  .trust-strip > div:not(.trust-intro) { font-size: 12px; }
+  .section-heading > p, .features-copy > p:not(.section-kicker), .step-card p,
+  .feature-card p { font-size: 13px; }
+  .feature-card h3 { font-size: 13px; }
+  .landing-cta h2 { font-size: 20px; }
+  .onboarding-aside-top { font-size: 12px; }
+  .onboarding-aside > p, .question-heading p, .finished-copy { font-size: 14px; }
+  .onboarding-aside-foot { font-size: 12px; }
+  .question-heading h2 { font-size: 23px; }
+  .answer-option > span:nth-child(2), .answer-select, .answer-other { font-size: 15px; }
+  .onboarding-form-footer .button { font-size: 13px; }
+  .onboarding-footer, .onboarding-footer span:last-child { font-size: 12px; }
+  .onboarding-footer { align-items: flex-start; flex-direction: column; justify-content: center; gap: 4px; padding-block: 9px; }
+  .workspace-header h1 { font-size: 17px; }
+  .header-eyebrow { font-size: 12px; }
+  .mobile-nav-link { font-size: 12px; }
+  .dashboard-welcome p:not(.section-kicker) { font-size: 14px; }
+  .welcome-location { font-size: 12px; }
+  .dashboard-hero-label { font-size: 12px; }
+  .dashboard-hero-copy > p { font-size: 14px; }
+  .button-hero { font-size: 13px; }
+  .progress-ring span { font-size: 12px; }
+  .progress-caption, .progress-link { font-size: 12px; }
+  .panel-heading h3 { font-size: 16px; }
+  .next-step-copy strong, .profile-facts strong { font-size: 13px; }
+  .next-step-copy span, .dashboard-note, .checklist-footnote { font-size: 12px; }
+  .profile-facts > div > span { font-size: 12px; }
+  .profile-panel-link { font-size: 12px; }
+  .dashboard-guide-grid .guide-card h3, .guide-grid .guide-card h3 { font-size: 15px; }
+  .dashboard-guide-grid .guide-card p, .guide-grid .guide-card p { font-size: 13px; }
+  .page-intro > div > p:last-child, .checklist-summary-copy > p:last-child,
+  .search-intro > p:not(.section-kicker) { font-size: 14px; }
+  .guides-meta, .guides-meta > span:last-child { font-size: 12px; }
+  .detail-hero > p:not(.section-kicker), .detail-prose, .detail-list p,
+  .procedure-list p, .mistake-list li { font-size: 14px; }
+  .detail-fact strong, .official-card > p:not(.section-kicker), .official-links a,
+  .validation-note p { font-size: 13px; }
+  .filter-tabs button { font-size: 12px; }
+  .tasks-count, .checklist-group-title { font-size: 12px; }
+  .task-row-copy strong { font-size: 14px; }
+  .task-row-copy p { font-size: 12px; }
+  .task-state, .task-guide-link { font-size: 12px; }
+  .search-box input, .popular-searches button { font-size: 13px; }
+}
+
+.onboarding-aside > p, .question-heading p, .finished-copy,
+.step-card p, .features-copy > p:not(.section-kicker), .feature-card p,
+.landing-cta > div:nth-child(2) > span, .sidebar-help p, .sidebar-help > span,
+.profile-copy strong, .profile-copy span, .header-search span,
+.dashboard-welcome p:not(.section-kicker), .dashboard-hero-copy > p,
+.next-step-copy span, .profile-facts strong, .guide-card p,
+.page-intro > div > p:last-child, .guides-help p,
+.detail-hero > p:not(.section-kicker), .detail-prose, .detail-list p,
+.procedure-list p, .mistake-list li, .detail-fact strong,
+.official-card > p:not(.section-kicker), .official-links a, .validation-note p,
+.checklist-summary-copy > p:last-child, .task-row-copy p,
+.search-intro > p:not(.section-kicker) { font-size: 14px; }
+
+.dashboard-note, .checklist-footnote, .search-hint, .guides-help strong,
+.detail-checklist-link, .profile-panel-link, .task-state, .task-guide-link { font-size: 13px; }
+
+@media (max-width: 620px) {
+  .feature-card p, .features-copy > p:not(.section-kicker), .task-row-copy p { font-size: 14px; }
+}

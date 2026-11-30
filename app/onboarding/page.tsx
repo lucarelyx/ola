@@ -94,7 +94,7 @@ export default function OnboardingPage() {
   return (
     <main className="onboarding-page">
       <header className="onboarding-header">
-        <Link href="/" className="landing-brand"><Image src={publicAsset("/brand/ola-icono-app.svg")} width={38} height={38} alt="" /><span>OLÁ</span></Link>
+        <Link href="/" className="landing-brand"><Image src={publicAsset("/brand/ola-icono-app.svg")} width={38} height={38} alt="" /><span>Olá</span></Link>
         <Link href="/" className="onboarding-exit"><Icon name="close" size={19} /><span>Salir</span></Link>
       </header>
       <div className="onboarding-layout">
@@ -103,7 +103,7 @@ export default function OnboardingPage() {
           <h1>Tu camino empieza <span>aquí.</span></h1>
           <p>Responde unas preguntas y prepararemos un punto de partida para tu nueva vida en Barcelona.</p>
           <div className="onboarding-aside-foot"><Icon name="shield" size={17} /><span>Al terminar, las respuestas se guardan en este navegador.</span></div>
-          <div className="onboarding-decoration" aria-hidden="true"><span>OLÁ</span><i /></div>
+          <div className="onboarding-decoration" aria-hidden="true"><span>Olá</span><i /></div>
         </aside>
         <section className="onboarding-form-card" aria-live="polite">
           {!finished ? (
@@ -179,7 +179,7 @@ export default function OnboardingPage() {
           )}
         </section>
       </div>
-      <footer className="onboarding-footer"><span>OLÁ · TE ACOMPAÑA EN BARCELONA</span><span>Hecho para empezar con calma <b>✳</b></span></footer>
+      <footer className="onboarding-footer"><span>Olá · TE ACOMPAÑA EN BARCELONA</span><span>Hecho para empezar con calma <b>✳</b></span></footer>
     </main>
   );
 }

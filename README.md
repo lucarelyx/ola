@@ -1,4 +1,4 @@
-# OLÁ · De Cero a BCN
+# Olá · De Cero a BCN
 
 Prototipo visual para acompañar a estudiantes internacionales en sus primeros pasos en Barcelona. Es una demostración de frontend; no incluye backend ni autenticación.
 
@@ -44,7 +44,7 @@ El workflow de `.github/workflows/deploy-pages.yml` publica la versión estátic
 
        git remote add origin https://github.com/TU_USUARIO/NOMBRE_REPOSITORIO.git
        git add -A
-       git commit -m "Prepare OLÁ for GitHub Pages"
+       git commit -m "Prepare Olá for GitHub Pages"
        git push -u origin main
 
 Cuando termine el workflow, GitHub mostrará el enlace en **Settings → Pages**. Los siguientes pushes a `main` publicarán los cambios automáticamente.

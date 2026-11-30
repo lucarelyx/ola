@@ -3,7 +3,7 @@ import { ProfileProvider } from "@/components/profile/profile-provider";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "OLÁ – De Cero a BCN · Tu llegada a Barcelona, con claridad",
+  title: "Olá · Tu llegada a Barcelona, con claridad",
   description: "Una ruta clara para organizar tus primeros pasos como estudiante internacional en Barcelona.",
 };
 

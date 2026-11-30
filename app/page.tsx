@@ -13,9 +13,9 @@ export default function Home() {
   return (
     <main className="landing">
       <header className="landing-header">
-        <Link href="/" className="landing-brand" aria-label="OLÁ inicio">
+        <Link href="/" className="landing-brand" aria-label="Olá inicio">
           <Image src={publicAsset("/brand/ola-icono-app.svg")} width={40} height={40} alt="" priority />
-          <span>OLÁ</span>
+          <span>Olá</span>
         </Link>
         <nav className="landing-nav" aria-label="Secciones">
           <a href="#como-funciona">Cómo funciona</a>
@@ -34,7 +34,7 @@ export default function Home() {
           <div className="eyebrow-pill"><span className="eyebrow-mark" /> TU VIDA NUEVA, CON MÁS CLARIDAD</div>
           <h1>Tu nueva vida en Barcelona <span>empieza con claridad.</span></h1>
           <p className="hero-description">
-            Los primeros pasos en otro país pueden ser mucho. OLÁ te ayuda a ordenar tus trámites, entender qué necesitas y sentirte en casa, paso a paso.
+            Los primeros pasos en otro país pueden ser mucho. Olá te ayuda a ordenar tus trámites, entender qué necesitas y sentirte en casa, paso a paso.
           </p>
           <div className="hero-actions">
             <Link className="button button-blue" href="/onboarding">
@@ -45,12 +45,12 @@ export default function Home() {
             </Link>
           </div>
           <div className="hero-note">
-            <div className="avatar-stack"><span>OL</span><span>+</span></div>
+            <div className="avatar-stack"><span>Ol</span><span>+</span></div>
             <span>Una guía cercana para empezar con buen pie.</span>
           </div>
         </div>
 
-        <div className="hero-visual" aria-label="Vista previa del panel de progreso de OLÁ">
+        <div className="hero-visual" aria-label="Vista previa del panel de progreso de Olá">
           <div className="hero-sun" />
           <div className="hero-scribble hero-scribble-one" />
           <div className="hero-scribble hero-scribble-two" />
@@ -135,7 +135,7 @@ export default function Home() {
         <Link className="button button-white" href="/onboarding">Crear mi ruta <Icon name="arrow-right" size={17} /></Link>
         <div className="cta-loop" aria-hidden="true" />
       </section>
-      <footer className="landing-footer"><Link href="/" className="footer-brand">OLÁ</Link><span>Una bienvenida más clara a Barcelona.</span><span>© OLÁ · De Cero a BCN</span></footer>
+      <footer className="landing-footer"><Link href="/" className="footer-brand">Olá</Link><span>Una bienvenida más clara a Barcelona.</span><span>© Olá · De Cero a BCN</span></footer>
     </main>
   );
 }

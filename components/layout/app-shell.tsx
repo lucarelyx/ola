@@ -43,16 +43,16 @@ export function AppShell({ children }: { children: ReactNode }) {
       : pathname === "/checklist"
         ? "Tu checklist"
         : pathname === "/buscar"
-          ? "Buscar en OLÁ"
+          ? "Buscar en Olá"
           : "Tu espacio en Barcelona";
 
   return (
     <ChecklistProvider>
       <div className="app-shell">
         <aside className="sidebar">
-          <Link className="sidebar-brand" href="/" aria-label="OLÁ, volver al inicio">
+          <Link className="sidebar-brand" href="/" aria-label="Olá, volver al inicio">
             <Image src={publicAsset("/brand/ola-icono-app.svg")} width={38} height={38} alt="" priority />
-            <span>OLÁ</span>
+            <span>Olá</span>
           </Link>
           <div className="sidebar-section-label">TU ESPACIO</div>
           <nav className="sidebar-nav" aria-label="Navegación principal">
