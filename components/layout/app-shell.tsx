@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect } from "react";
 import type { ReactNode } from "react";
+import { HelpChat } from "@/components/assistant/help-chat";
 import { ChecklistProvider } from "@/components/checklist/checklist-provider";
 import { useStudentProfile } from "@/components/profile/profile-provider";
 import { Icon } from "@/components/ui/icon";
@@ -116,6 +117,7 @@ export function AppShell({ children }: { children: ReactNode }) {
           </nav>
         </div>
       </div>
+      <HelpChat />
     </ChecklistProvider>
   );
 }
