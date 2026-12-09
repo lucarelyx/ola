@@ -366,11 +366,21 @@ button { color: inherit; }
 .guide-quick-action:hover { border-color: #9eb3e7; transform: translateY(-1px); }
 .guide-quick-action > svg:first-child { color: #6d88c5; }
 .guide-quick-action > svg:last-child { color: #8998b4; }
+.guide-section-nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 9px; }
+.guide-section-link { min-height: 67px; display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid #e6eaf0; border-radius: 10px; color: #526179; background: #fff; transition: border-color .15s ease, box-shadow .15s ease, transform .15s ease; }
+.guide-section-link:hover { border-color: #c4d2ef; box-shadow: 0 5px 15px #2436540a; transform: translateY(-1px); }
+.guide-section-link:focus-visible { outline: 3px solid #9db5f1; outline-offset: 2px; }
+.guide-section-icon { width: 35px; height: 35px; display: grid; place-items: center; flex: none; border-radius: 10px; color: #5475bc; background: #f0f4fc; }
+.guide-section-copy { min-width: 0; display: flex; flex: 1; flex-direction: column; gap: 3px; }
+.guide-section-copy strong { color: #3d4d65; font-size: 13px; font-weight: 680; }
+.guide-section-copy small { color: #77849a; font-size: 12px; }
+.guide-section-link > svg:last-child { flex: none; color: #91a0b7; }
 .detail-hero-decoration { width: 210px; height: 150px; position: absolute; top: 17px; right: 40px; border: 1px solid #5c78b020; border-radius: 50%; transform: rotate(-33deg); }
 .detail-hero-decoration::after { content: ""; position: absolute; inset: 13px -18px; border: 1px solid #5c78b020; border-radius: 50%; }
 .detail-columns { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(220px, .72fr); align-items: start; gap: 16px; }
 .detail-main { padding: 0 20px; border: 1px solid #e9ecf0; border-radius: 12px; background: #fff; }
 .detail-section { padding: 19px 0; border-bottom: 1px solid #eef0f3; }
+.detail-section[id] { scroll-margin-top: 20px; }
 .detail-section:last-child { border-bottom: 0; }
 .detail-section-heading { display: flex; align-items: center; gap: 10px; }
 .detail-index { width: 27px; height: 27px; display: grid; place-items: center; flex: none; border-radius: 8px; color: #5874b6; background: #eef2fb; font-size: 8px; font-weight: 720; }
@@ -381,9 +391,13 @@ button { color: inherit; }
 .detail-list li > span { width: 18px; height: 18px; display: grid; place-items: center; flex: none; border-radius: 50%; color: #4c9a74; background: #edf7f1; }
 .document-list li > span { border-radius: 5px; color: #6983bd; background: #f0f3fb; }
 .detail-list p { margin: 0; color: #6f7c90; font-size: 9px; line-height: 1.7; }
+.document-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(235px, 1fr)); gap: 8px; }
+.document-list li { min-width: 0; padding: 11px; border: 1px solid #e9edf3; border-radius: 9px; background: #fbfcfe; }
+.document-list li > span { width: 27px; height: 27px; border-radius: 8px; }
 .procedure-list { display: flex; flex-direction: column; gap: 0; margin: 13px 0 0 37px; padding: 0; list-style: none; }
-.procedure-list li { min-height: 39px; display: flex; align-items: flex-start; gap: 10px; }
-.procedure-list li > span { padding-top: 1px; color: var(--orange); font-size: 8px; font-weight: 740; }
+.procedure-list li { min-height: 42px; position: relative; display: flex; align-items: flex-start; gap: 11px; padding-bottom: 13px; }
+.procedure-list li:not(:last-child)::after { width: 2px; position: absolute; top: 25px; bottom: 1px; left: 11px; border-radius: 2px; background: #e6eaf2; content: ""; }
+.procedure-list li > span { width: 24px; height: 24px; position: relative; z-index: 1; display: grid; place-items: center; flex: none; border: 1px solid #e3e9f5; border-radius: 50%; color: #4e6eb4; background: #f2f5fc; font-size: 12px; font-weight: 740; }
 .procedure-list p { margin: 0; color: #6f7c90; font-size: 9px; line-height: 1.7; }
 .mistakes-section .detail-index { color: #b17a53; background: #fff3e9; }
 .mistake-list { display: flex; flex-direction: column; gap: 8px; margin: 13px 0 0 37px; padding: 0; list-style: none; }

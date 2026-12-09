@@ -40,23 +40,40 @@ export default async function GuideDetailPage({
         )}
         <div className="detail-hero-decoration" />
       </section>
+      <nav className="guide-section-nav" aria-label="Secciones de esta guía">
+        <a href="#requisitos" className="guide-section-link">
+          <span className="guide-section-icon"><Icon name="shield" size={18} /></span>
+          <span className="guide-section-copy"><strong>Antes de empezar</strong><small>{guide.requirements.length} puntos para revisar</small></span>
+          <Icon name="arrow-up-right" size={15} />
+        </a>
+        <a href="#documentos" className="guide-section-link">
+          <span className="guide-section-icon"><Icon name="file" size={18} /></span>
+          <span className="guide-section-copy"><strong>Qué preparar</strong><small>{guide.documents.length} elementos en la lista</small></span>
+          <Icon name="arrow-up-right" size={15} />
+        </a>
+        <a href="#pasos" className="guide-section-link">
+          <span className="guide-section-icon"><Icon name="list" size={18} /></span>
+          <span className="guide-section-copy"><strong>Cómo avanzar</strong><small>{guide.steps.length} pasos ordenados</small></span>
+          <Icon name="arrow-up-right" size={15} />
+        </a>
+      </nav>
       <div className="detail-columns">
         <div className="detail-main">
           <section className="detail-section">
             <div className="detail-section-heading"><span className="detail-index">01</span><div><p className="section-kicker">PARA EMPEZAR</p><h3>¿Para qué sirve?</h3></div></div>
             <p className="detail-prose">{guide.purpose}</p>
           </section>
-          <section className="detail-section">
+          <section className="detail-section" id="requisitos">
             <div className="detail-section-heading"><span className="detail-index">02</span><div><p className="section-kicker">ANTES DE EMPEZAR</p><h3>Requisitos</h3></div></div>
             <ul className="detail-list">{guide.requirements.map((item) => <li key={item}><span><Icon name="check" size={14} /></span><p>{item}</p></li>)}</ul>
           </section>
-          <section className="detail-section">
+          <section className="detail-section" id="documentos">
             <div className="detail-section-heading"><span className="detail-index">03</span><div><p className="section-kicker">PONLO EN MARCHA</p><h3>Documentación</h3></div></div>
             <ul className="detail-list document-list">{guide.documents.map((item) => <li key={item}><span><Icon name="file" size={14} /></span><p>{item}</p></li>)}</ul>
           </section>
-          <section className="detail-section">
+          <section className="detail-section" id="pasos">
             <div className="detail-section-heading"><span className="detail-index">04</span><div><p className="section-kicker">PASO A PASO</p><h3>Cómo avanzar</h3></div></div>
-            <ol className="procedure-list">{guide.steps.map((step, index) => <li key={step}><span>{String(index + 1).padStart(2, "0")}</span><p>{step}</p></li>)}</ol>
+            <ol className="procedure-list">{guide.steps.map((step, index) => <li key={step}><span aria-hidden="true">{String(index + 1).padStart(2, "0")}</span><p>{step}</p></li>)}</ol>
           </section>
           <section className="detail-section mistakes-section">
             <div className="detail-section-heading"><span className="detail-index"><Icon name="circle-help" size={17} /></span><div><p className="section-kicker">UN POCO DE CONTEXTO</p><h3>Errores frecuentes</h3></div></div>
