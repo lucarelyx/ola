@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3000" height="1230" viewBox="0 0 3000 1230">
+<rect width="3000" height="1230" fill="#FCFCFD"/>
+<text x="70" y="68" font-family="Arial, sans-serif" font-size="42" fill="#26323A" font-weight="700" text-anchor="start">Mapa de red del proyecto Olá</text>
+<text x="70" y="108" font-family="Arial, sans-serif" font-size="23" fill="#59636D" font-weight="400" text-anchor="start">Flujo de fases y dependencias principales, sin duraciones</text>
+<rect x="140" y="145" width="2720" height="92" rx="12" fill="#F8E9EC" stroke="#B5122B" stroke-width="2"/>
+<text x="1500" y="202" font-family="Arial, sans-serif" font-size="23" fill="#B5122B" font-weight="700" text-anchor="middle">Gestión del proyecto: seguimiento transversal durante todas las fases</text>
+<polyline points="200,615.0 270,615.0" fill="none" stroke="#AAB2B9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><polygon points="270,615.0 258,608.0 258,622.0" fill="#AAB2B9"/>
+<polyline points="540,615 620,615 620,320 700,320" fill="none" stroke="#AAB2B9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><polygon points="700,320 688,313 688,327" fill="#AAB2B9"/>
+<polyline points="540,615 700,615" fill="none" stroke="#AAB2B9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><polygon points="700,615 688,608 688,622" fill="#AAB2B9"/>
+<polyline points="540,615 620,615 620,910 700,910" fill="none" stroke="#AAB2B9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><polygon points="700,910 688,903 688,917" fill="#AAB2B9"/>
+<polyline points="995,320.0 1060,320.0" fill="none" stroke="#AAB2B9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><polygon points="1060,320.0 1048,313.0 1048,327.0" fill="#AAB2B9"/>
+<polyline points="1355,320.0 1420,320.0" fill="none" stroke="#AAB2B9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><polygon points="1420,320.0 1408,313.0 1408,327.0" fill="#AAB2B9"/>
+<polyline points="995,615.0 1060,615.0" fill="none" stroke="#AAB2B9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><polygon points="1060,615.0 1048,608.0 1048,622.0" fill="#AAB2B9"/>
+<polyline points="1355,615.0 1420,615.0" fill="none" stroke="#AAB2B9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><polygon points="1420,615.0 1408,608.0 1408,622.0" fill="#AAB2B9"/>
+<polyline points="995,910.0 1060,910.0" fill="none" stroke="#AAB2B9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><polygon points="1060,910.0 1048,903.0 1048,917.0" fill="#AAB2B9"/>
+<polyline points="1355,910.0 1420,910.0" fill="none" stroke="#AAB2B9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><polygon points="1420,910.0 1408,903.0 1408,917.0" fill="#AAB2B9"/>
+<polyline points="1715,320 1780,320 1780,615 1850,615" fill="none" stroke="#AAB2B9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><polygon points="1850,615 1838,608 1838,622" fill="#AAB2B9"/>
+<polyline points="1715,615 1850,615" fill="none" stroke="#AAB2B9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><polygon points="1850,615 1838,608 1838,622" fill="#AAB2B9"/>
+<polyline points="1715,910 1780,910 1780,615 1850,615" fill="none" stroke="#AAB2B9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><polygon points="1850,615 1838,608 1838,622" fill="#AAB2B9"/>
+<polyline points="2140,615.0 2200,615.0" fill="none" stroke="#AAB2B9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><polygon points="2200,615.0 2188,608.0 2188,622.0" fill="#AAB2B9"/>
+<polyline points="2450,615.0 2500,615.0" fill="none" stroke="#AAB2B9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><polygon points="2500,615.0 2488,608.0 2488,622.0" fill="#AAB2B9"/>
+<polyline points="2750,615.0 2800,615.0" fill="none" stroke="#AAB2B9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><polygon points="2800,615.0 2788,608.0 2788,622.0" fill="#AAB2B9"/>
+<rect x="55" y="555" width="145" height="120" rx="12" fill="#FFFFFF" stroke="#AAB2B9" stroke-width="3"/>
+<text x="127.5" y="608.0" font-family="Arial, sans-serif" font-size="22" fill="#26323A" font-weight="700" text-anchor="middle">Inicio del</text>
+<text x="127.5" y="638.0" font-family="Arial, sans-serif" font-size="22" fill="#26323A" font-weight="700" text-anchor="middle">proyecto</text>
+<rect x="270" y="540" width="270" height="150" rx="12" fill="#F8E9EC" stroke="#B5122B" stroke-width="3"/>
+<text x="405.0" y="608.0" font-family="Arial, sans-serif" font-size="22" fill="#B5122B" font-weight="700" text-anchor="middle">Investigación y</text>
+<text x="405.0" y="638.0" font-family="Arial, sans-serif" font-size="22" fill="#B5122B" font-weight="700" text-anchor="middle">definición del servicio</text>
+<rect x="700" y="245" width="295" height="150" rx="12" fill="#FFFFFF" stroke="#AAB2B9" stroke-width="3"/>
+<text x="847.5" y="313.0" font-family="Arial, sans-serif" font-size="22" fill="#26323A" font-weight="700" text-anchor="middle">Diseño de producto</text>
+<text x="847.5" y="343.0" font-family="Arial, sans-serif" font-size="22" fill="#26323A" font-weight="700" text-anchor="middle">y contenido</text>
+<rect x="1060" y="245" width="295" height="150" rx="12" fill="#FFFFFF" stroke="#AAB2B9" stroke-width="3"/>
+<text x="1207.5" y="313.0" font-family="Arial, sans-serif" font-size="22" fill="#26323A" font-weight="700" text-anchor="middle">Desarrollo de la</text>
+<text x="1207.5" y="343.0" font-family="Arial, sans-serif" font-size="22" fill="#26323A" font-weight="700" text-anchor="middle">plataforma web</text>
+<rect x="1420" y="245" width="295" height="150" rx="12" fill="#FFFFFF" stroke="#AAB2B9" stroke-width="3"/>
+<text x="1567.5" y="328.0" font-family="Arial, sans-serif" font-size="22" fill="#26323A" font-weight="700" text-anchor="middle">Integración</text>
+<rect x="700" y="540" width="295" height="150" rx="12" fill="#FFFFFF" stroke="#AAB2B9" stroke-width="3"/>
+<text x="847.5" y="608.0" font-family="Arial, sans-serif" font-size="22" fill="#26323A" font-weight="700" text-anchor="middle">Posicionamiento</text>
+<text x="847.5" y="638.0" font-family="Arial, sans-serif" font-size="22" fill="#26323A" font-weight="700" text-anchor="middle">e identidad</text>
+<rect x="1060" y="540" width="295" height="150" rx="12" fill="#FFFFFF" stroke="#AAB2B9" stroke-width="3"/>
+<text x="1207.5" y="623.0" font-family="Arial, sans-serif" font-size="22" fill="#26323A" font-weight="700" text-anchor="middle">Plan de marketing</text>
+<rect x="1420" y="540" width="295" height="150" rx="12" fill="#FFFFFF" stroke="#AAB2B9" stroke-width="3"/>
+<text x="1567.5" y="608.0" font-family="Arial, sans-serif" font-size="22" fill="#26323A" font-weight="700" text-anchor="middle">Materiales y</text>
+<text x="1567.5" y="638.0" font-family="Arial, sans-serif" font-size="22" fill="#26323A" font-weight="700" text-anchor="middle">campaña</text>
+<rect x="700" y="835" width="295" height="150" rx="12" fill="#FFFFFF" stroke="#AAB2B9" stroke-width="3"/>
+<text x="847.5" y="903.0" font-family="Arial, sans-serif" font-size="22" fill="#26323A" font-weight="700" text-anchor="middle">Modelo y oferta</text>
+<text x="847.5" y="933.0" font-family="Arial, sans-serif" font-size="22" fill="#26323A" font-weight="700" text-anchor="middle">comercial</text>
+<rect x="1060" y="835" width="295" height="150" rx="12" fill="#FFFFFF" stroke="#AAB2B9" stroke-width="3"/>
+<text x="1207.5" y="903.0" font-family="Arial, sans-serif" font-size="22" fill="#26323A" font-weight="700" text-anchor="middle">Prospección y</text>
+<text x="1207.5" y="933.0" font-family="Arial, sans-serif" font-size="22" fill="#26323A" font-weight="700" text-anchor="middle">demostraciones</text>
+<rect x="1420" y="835" width="295" height="150" rx="12" fill="#FFFFFF" stroke="#AAB2B9" stroke-width="3"/>
+<text x="1567.5" y="903.0" font-family="Arial, sans-serif" font-size="22" fill="#26323A" font-weight="700" text-anchor="middle">Negociación y</text>
+<text x="1567.5" y="933.0" font-family="Arial, sans-serif" font-size="22" fill="#26323A" font-weight="700" text-anchor="middle">acuerdos piloto</text>
+<rect x="1850" y="540" width="290" height="150" rx="12" fill="#F8E9EC" stroke="#B5122B" stroke-width="3"/>
+<text x="1995.0" y="608.0" font-family="Arial, sans-serif" font-size="22" fill="#B5122B" font-weight="700" text-anchor="middle">Activación de</text>
+<text x="1995.0" y="638.0" font-family="Arial, sans-serif" font-size="22" fill="#B5122B" font-weight="700" text-anchor="middle">módulos</text>
+<rect x="2200" y="540" width="250" height="150" rx="12" fill="#FFFFFF" stroke="#AAB2B9" stroke-width="3"/>
+<text x="2325.0" y="608.0" font-family="Arial, sans-serif" font-size="22" fill="#26323A" font-weight="700" text-anchor="middle">Operación del</text>
+<text x="2325.0" y="638.0" font-family="Arial, sans-serif" font-size="22" fill="#26323A" font-weight="700" text-anchor="middle">piloto</text>
+<rect x="2500" y="540" width="250" height="150" rx="12" fill="#FFFFFF" stroke="#AAB2B9" stroke-width="3"/>
+<text x="2625.0" y="593.0" font-family="Arial, sans-serif" font-size="22" fill="#26323A" font-weight="700" text-anchor="middle">Evaluación,</text>
+<text x="2625.0" y="623.0" font-family="Arial, sans-serif" font-size="22" fill="#26323A" font-weight="700" text-anchor="middle">transferencia y</text>
+<text x="2625.0" y="653.0" font-family="Arial, sans-serif" font-size="22" fill="#26323A" font-weight="700" text-anchor="middle">cierre</text>
+<rect x="2800" y="565" width="150" height="100" rx="12" fill="#FFFFFF" stroke="#AAB2B9" stroke-width="3"/>
+<text x="2875.0" y="608.0" font-family="Arial, sans-serif" font-size="22" fill="#26323A" font-weight="700" text-anchor="middle">Fin del</text>
+<text x="2875.0" y="638.0" font-family="Arial, sans-serif" font-size="22" fill="#26323A" font-weight="700" text-anchor="middle">proyecto</text>
+<text x="1500" y="1140" font-family="Arial, sans-serif" font-size="19" fill="#59636D" font-weight="400" text-anchor="middle">Las ramas de marketing y ventas avanzan en paralelo con la web y convergen antes de activar el piloto.</text>
+</svg>

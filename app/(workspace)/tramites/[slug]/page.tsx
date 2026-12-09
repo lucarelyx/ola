@@ -27,6 +27,17 @@ export default async function GuideDetailPage({
         <h2>{guide.title}</h2>
         <p>{guide.summary}</p>
         <div className="detail-hero-meta"><span><Icon name="clock" size={15} /> {guide.timing.startsWith("Pendiente") ? "Plazo por confirmar" : "Consulta el plazo aplicable"}</span><span><Icon name="shield" size={15} /> Información oficial</span></div>
+        {guide.actions && guide.actions.length > 0 && (
+          <div className="guide-quick-actions" aria-label="Accesos rápidos del trámite">
+            {guide.actions.map((action) => (
+              <a className="guide-quick-action" href={action.href} target="_blank" rel="noreferrer" key={action.href}>
+                <Icon name={action.icon} size={16} />
+                <span>{action.label}</span>
+                <Icon name="external" size={14} />
+              </a>
+            ))}
+          </div>
+        )}
         <div className="detail-hero-decoration" />
       </section>
       <div className="detail-columns">

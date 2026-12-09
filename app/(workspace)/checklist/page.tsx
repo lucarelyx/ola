@@ -26,7 +26,7 @@ export default function ChecklistPage() {
         <div className="checklist-summary-copy">
           <p className="section-kicker">CHECKLIST DE PASOS</p>
           <h2>Cada paso cuenta.</h2>
-          <p>Aquí marcas tus avances. Abre «Ver guía» si necesitas instrucciones para un paso.</p>
+          <p>Tu perfil describe tu situación; este checklist registra tus avances. Marca cada paso cuando lo completes. Si ya tenías avances guardados, revísalos una vez; abre «Ver guía» para ver las instrucciones.</p>
         </div>
         <div className="checklist-score">
           <strong>{progress}<small>%</small></strong>

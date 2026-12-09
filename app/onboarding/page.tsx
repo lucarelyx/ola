@@ -11,7 +11,7 @@ const questions = [
   {
     field: "nationality",
     label: "¿Cuál es tu nacionalidad?",
-    help: "Usaremos esta respuesta como contexto para organizar la información.",
+    help: "Tu respuesta queda guardada en tu perfil. Si tu país no aparece, elige «Otra nacionalidad» y escríbelo como aparece en tus documentos.",
     options: ["Argentina", "Bolivia", "Brasil", "Chile", "Colombia", "Ecuador", "España", "Estados Unidos", "Francia", "Italia", "México", "Perú", "Portugal", "Venezuela", "Otra nacionalidad", "Prefiero no indicarla"],
   },
   {

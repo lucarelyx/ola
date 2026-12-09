@@ -17,6 +17,7 @@ export type Guide = {
   commonMistakes: string[];
   keywords: string[];
   sources: { label: string; href: string }[];
+  actions?: { label: string; href: string; icon: IconName }[];
 };
 
 export const guides: Guide[] = [
@@ -24,43 +25,58 @@ export const guides: Guide[] = [
     slug: "nie",
     title: "Número NIE",
     category: "Identificación",
-    summary: "Entiende qué es el NIE y cómo comprobar si ya tienes uno asignado.",
+    summary: "Comprueba si ya tienes un NIE y revisa los pasos para solicitarlo cuando corresponda.",
     icon: "file",
     tone: "blue",
     purpose:
       "El NIE es un número personal de identificación para personas extranjeras. No es una tarjeta física: puede aparecer en una resolución o en otros documentos oficiales.",
     requirements: [
-      "La asignación y la vía dependen del motivo por el que te relacionas con España.",
-      "La Policía indica que puede solicitarse si existen intereses económicos, profesionales o sociales en España y se cumplen las condiciones aplicables.",
-      "Pendiente de validación: confirma si tu autorización de estudios ya incluye un NIE antes de iniciar otra solicitud.",
+      "Busca primero el número en tu visado, resolución de estancia o documentación de extranjería: en algunos procedimientos se asigna de oficio.",
+      "La solicitud a instancia propia se dirige a personas que se relacionan con España por intereses económicos, profesionales, sociales u otros motivos y cumplen los requisitos oficiales.",
+      "Si la solicitas desde España, Interior indica que no debes encontrarte en situación irregular y que tienes que explicar el motivo.",
     ],
     documents: [
-      "El formulario oficial EX-15 contempla la solicitud de NIE y certificados.",
-      "La documentación justificativa concreta depende del motivo y de la situación de cada persona. Pendiente de validación.",
+      "Formulario EX-15 por duplicado, cumplimentado y firmado.",
+      "Pasaporte completo, documento de identidad o título de viaje vigente: original y copia.",
+      "Justificante del pago de la tasa modelo 790, código 012.",
+      "Documento que explique el motivo de la solicitud. Si presenta la solicitud otra persona, también necesita poder suficiente.",
     ],
     steps: [
-      "Busca el número en tu resolución, visado o documentación de extranjería.",
-      "Si no aparece, revisa la vía aplicable en la información oficial y el formulario EX-15.",
-      "Confirma cita, canal de presentación y documentos para tu caso antes de entregar la solicitud.",
+      "Comprueba si el NIE ya aparece en tu documentación. Si estudias en España, confirma primero si se asignará junto con tu visado o autorización.",
+      "Si necesitas pedir la asignación por tu cuenta, completa el EX-15 por duplicado y reúne el documento de identidad, la tasa y la prueba del motivo.",
+      "Desde España, presenta la solicitud personalmente o mediante representante en una Oficina de Extranjería o Comisaría de Policía. Revisa en la cita previa si hace falta reservar hora en Barcelona.",
+      "Si estás fuera de España, consulta con el consulado español que corresponda a tu residencia. Guarda el justificante de registro.",
     ],
     responsible: "Dirección General de la Policía · información de Extranjería.",
-    timing: "Pendiente de validación para el procedimiento y la provincia.",
-    cost: "Pendiente de validación.",
+    timing: "Interior señala un máximo de cinco días para resolver y notificar, desde que la solicitud entra en el registro del órgano competente.",
+    cost: "Se abona la tasa 790, código 012. Comprueba el importe actual al generar el formulario.",
     commonMistakes: [
       "Confundir el NIE (número) con la TIE (tarjeta física).",
       "Iniciar una segunda solicitud sin comprobar los documentos que ya tienes.",
       "Dar por hecho que todas las solicitudes siguen el mismo canal.",
     ],
-    keywords: ["número de identidad extranjero", "ex15", "policía", "documentación", "identificación"],
+    keywords: ["número de identidad extranjero", "ex15", "policía", "documentación", "identificación", "cita previa"],
     sources: [
       {
-        label: "Policía Nacional · información de Extranjería",
-        href: "https://www.policia.es/_es/extranjeria_extranjeros.php",
+        label: "Ministerio del Interior · asignación y documentos",
+        href: "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/extranjeria/regimen-general/documentacion-de-las-personas-extranjeras/index.html",
       },
       {
-        label: "Ministerio de Inclusión · formulario EX-15",
+        label: "Ministerio de Inclusión · descargar EX-15",
         href: "https://www.inclusion.gob.es/documents/d/migraciones/ex15-formulario-solicitud-numero-de-identidad-de-extranjero-y-certificados",
       },
+      {
+        label: "Policía Nacional · tasa 790, código 012",
+        href: "https://sede.policia.gob.es/Tasa790_012/",
+      },
+      {
+        label: "Cita previa de Extranjería",
+        href: "https://icp.administracionelectronica.gob.es/icpplus/index.html",
+      },
+    ],
+    actions: [
+      { label: "Descargar EX-15", href: "https://www.inclusion.gob.es/documents/d/migraciones/ex15-formulario-solicitud-numero-de-identidad-de-extranjero-y-certificados", icon: "file" },
+      { label: "Abrir cita previa", href: "https://icp.administracionelectronica.gob.es/icpplus/index.html", icon: "calendar" },
     ],
   },
   {
@@ -92,7 +108,7 @@ export const guides: Guide[] = [
     responsible: "Policía Nacional · Unidad de Documentación de Barcelona.",
     timing:
       "La Policía indica un plazo de un mes desde la entrada en España o desde la concesión de la autorización, según el supuesto, para estancias superiores a seis meses.",
-    cost: "La Policía publica 16,08 € para la TIE que documenta la primera concesión de estancia o residencia (tarifa consultada en septiembre de 2026). Comprueba el importe al rellenar la tasa.",
+    cost: "La cuantía depende del tipo de tarjeta. Comprueba el importe vigente al generar la tasa 790, código 012.",
     commonMistakes: [
       "Confundir el número NIE con la tarjeta TIE.",
       "Elegir una cita distinta a expedición o toma de huellas.",
@@ -113,34 +129,40 @@ export const guides: Guide[] = [
         href: "https://sede.policia.gob.es/Tasa790_012/",
       },
     ],
+    actions: [
+      { label: "Pedir cita para huellas", href: "https://icp.administracionelectronica.gob.es/icpplus/index.html", icon: "calendar" },
+      { label: "Consultar tasa 790-012", href: "https://sede.policia.gob.es/Tasa790_012/", icon: "file" },
+    ],
   },
   {
     slug: "empadronamiento",
     title: "Empadronamiento",
     category: "Trámites locales",
-    summary: "Registra tu residencia en Barcelona y consulta la documentación según tu vivienda.",
+    summary: "Solicita el alta en Barcelona y elige la vía según tu vivienda y tus documentos.",
     icon: "map-pin",
     tone: "green",
     purpose:
       "El padrón municipal deja constancia de que resides habitualmente en Barcelona y conecta tu domicilio con determinados servicios y gestiones.",
     requirements: [
-      "El Ajuntament solicita documentación de identificación y documentos relativos al domicilio.",
-      "Los justificantes válidos dependen de si eres titular del contrato, vives con otra persona o tienes otra situación de vivienda.",
-      "Pendiente de validación: revisa el asistente oficial con tu caso concreto.",
+      "Necesitas acreditar tu identidad y el domicilio en el que resides. La documentación cambia si eres titular del contrato, vives con otra persona o estás en una residencia.",
+      "La solicitud digital requiere identificarte en el portal municipal y firmar electrónicamente.",
+      "Si no puedes completar el trámite digital, consulta la atención presencial y pide cita en una Oficina de Atención Ciudadana (OAC).",
     ],
     documents: [
-      "Documento de identificación de las personas que se empadronan.",
-      "Documento que acredite el domicilio; el Ajuntament define alternativas según la situación.",
-      "Si otra persona es titular de la vivienda, consulta la documentación adicional que exige el Ajuntament.",
+      "Documento de identidad vigente de cada persona que se empadrona. Para personas extranjeras, el Ajuntament admite pasaporte o tarjeta de residencia; puede pedir el certificado NIE a ciudadanía de la UE si ya lo tiene.",
+      "Justificante del domicilio: por ejemplo, contrato de alquiler vigente a tu nombre o documento que acredite la propiedad.",
+      "Si el contrato está a nombre de otra persona, prepara la autorización para empadronarte y una copia de su documento de identidad.",
+      "Revisa la lista oficial para casos distintos, contratos prorrogados o vivienda colectiva; el Ajuntament puede pedir documentación adicional.",
     ],
     steps: [
-      "Identifica qué opción describe tu vínculo con la vivienda.",
-      "Consulta el trámite oficial de alta y reúne los documentos de identidad y domicilio.",
-      "Presenta la solicitud por el canal disponible y conserva el justificante.",
+      "Elige la vía: alta telemática con identificación y firma electrónica, o atención presencial en una OAC con cita previa.",
+      "Comprueba en la ficha oficial qué documento de domicilio corresponde a tu vivienda y reúne también la identificación de todas las personas que se empadronan.",
+      "En línea, selecciona «Alta en el padrón», completa el formulario, adjunta los documentos y firma la solicitud. En persona, lleva los documentos a la cita de la OAC.",
+      "Guarda el justificante. Si los documentos son correctos, el Ajuntament indica que suele enviar la confirmación por correo en unos siete días naturales.",
     ],
     responsible: "Ajuntament de Barcelona · Oficina d'Atenció Ciutadana.",
-    timing: "Pendiente de validación para la vía de presentación y tu expediente.",
-    cost: "Pendiente de validación.",
+    timing: "Si los documentos son correctos, el Ajuntament indica una confirmación aproximada de siete días naturales. El plazo máximo de respuesta es de tres meses.",
+    cost: "Gratuito.",
     commonMistakes: [
       "Preparar documentos de domicilio que no corresponden al tipo de alojamiento.",
       "Olvidar revisar si el titular de la vivienda debe autorizar o aportar documentos.",
@@ -150,8 +172,16 @@ export const guides: Guide[] = [
     sources: [
       {
         label: "Ajuntament de Barcelona · alta en el padrón",
-        href: "https://seuelectronica.ajuntament.barcelona.cat/APPS/portaltramits/es/ciudadano/descripcio/T135i/PTCIU.html",
+        href: "https://seuelectronica.ajuntament.barcelona.cat/APPS/portaltramits/es/ciudadano/descripcio/T135i/default.html",
       },
+      {
+        label: "Ajuntament de Barcelona · cita previa OAC",
+        href: "https://seuelectronica.ajuntament.barcelona.cat/APPS/portaltramits/portal/channel/PTCIU.html?language=es&stpid=20230001668&style=ciudadano",
+      },
+    ],
+    actions: [
+      { label: "Iniciar alta online", href: "https://seuelectronica.ajuntament.barcelona.cat/APPS/portaltramits/es/ciudadano/descripcio/T135i/default.html", icon: "external" },
+      { label: "Pedir cita en una OAC", href: "https://seuelectronica.ajuntament.barcelona.cat/APPS/portaltramits/portal/channel/PTCIU.html?language=es&stpid=20230001668&style=ciudadano", icon: "calendar" },
     ],
   },
   {
