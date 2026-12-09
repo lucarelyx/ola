@@ -27,6 +27,12 @@ export function AppShell({ children }: { children: ReactNode }) {
   const pathname = usePathname();
   const router = useRouter();
   const { profile } = useStudentProfile();
+  const profileNationality = profile.nationality === "Otra nacionalidad"
+    ? profile.nationalityOther || "Otra nacionalidad"
+    : profile.nationality || "Estudiante internacional";
+  const profileNationalityLabel = profile.spanishCitizenship === "Sí" && profile.nationality !== "España"
+    ? profileNationality + " + España"
+    : profileNationality;
   useEffect(() => {
     function handleShortcut(event: KeyboardEvent) {
       if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
@@ -80,7 +86,7 @@ export function AppShell({ children }: { children: ReactNode }) {
             </div>
             <div className="profile-row">
               <div className="avatar avatar-small"><Icon name="user" size={16} /></div>
-              <div className="profile-copy"><strong>Tu perfil</strong><span>{profile.nationality === "Otra nacionalidad" ? profile.nationalityOther || "Otra nacionalidad" : profile.nationality || "Estudiante internacional"}</span></div>
+              <div className="profile-copy"><strong>Tu perfil</strong><span>{profileNationalityLabel}</span></div>
             </div>
           </div>
         </aside>

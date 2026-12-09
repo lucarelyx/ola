@@ -6,6 +6,7 @@ import type { ReactNode } from "react";
 export type StudentProfile = {
   nationality: string;
   nationalityOther: string;
+  spanishCitizenship: string;
   arrival: string;
   situation: string;
   housing: string;
@@ -19,6 +20,7 @@ const storageKey = "ola-student-profile-v1";
 const emptyProfile: StudentProfile = {
   nationality: "",
   nationalityOther: "",
+  spanishCitizenship: "",
   arrival: "",
   situation: "",
   housing: "",

@@ -29,6 +29,9 @@ export default function DashboardPage() {
         : ["nie", "empadronamiento", "tarjeta-sanitaria", "cuenta-bancaria", "linea-movil"];
   const recommendedGuides = guides.filter((guide) => recommendedSlugs.includes(guide.slug));
   const nationality = profile.nationality === "Otra nacionalidad" ? profile.nationalityOther || "Otra nacionalidad" : profile.nationality || "Sin indicar";
+  const nationalitySummary = profile.spanishCitizenship === "Sí" && nationality !== "España" && nationality !== "Sin indicar"
+    ? nationality + " + España"
+    : nationality;
   const arrivalMessage = profile.arrival === "Ya estoy en Barcelona"
     ? "Barcelona ya es tu casa. Vamos con lo que sigue."
     : profile.arrival
@@ -92,8 +95,8 @@ export default function DashboardPage() {
             <div className="profile-mini-avatar"><Icon name="user" size={17} /></div>
           </div>
           <div className="profile-facts">
-            <div><span>PAÍS DE NACIONALIDAD</span><strong><Icon name="globe" size={15} /> {nationality}</strong></div>
-            <div><span>SITUACIÓN</span><strong><Icon name="book" size={15} /> {profile.situation || "Sin indicar"}</strong></div>
+            <div><span>{profile.spanishCitizenship === "Sí" ? "NACIONALIDADES" : "PAÍS DE NACIONALIDAD"}</span><strong><Icon name="globe" size={15} /> {nationalitySummary}</strong></div>
+            <div><span>SITUACIÓN</span><strong><Icon name="book" size={15} /> {profile.spanishCitizenship === "Sí" || profile.nationality === "España" ? "Ciudadanía española" : profile.situation || "Sin indicar"}</strong></div>
             <div><span>ALOJAMIENTO</span><strong><i className={"fact-status " + (profile.housing.startsWith("Sí") ? "fact-status-ready" : "fact-status-pending")} /> {profile.housing || "Sin indicar"}</strong></div>
             <div><span>NIE</span><strong><i className={"fact-status " + (profile.nie.startsWith("Sí") ? "fact-status-ready" : "fact-status-pending")} /> {profile.nie || "Sin indicar"}</strong></div>
             <div><span>TIE</span><strong><i className={"fact-status " + (profile.tie.startsWith("Sí") ? "fact-status-ready" : "fact-status-pending")} /> {profile.tie || "Sin indicar"}</strong></div>

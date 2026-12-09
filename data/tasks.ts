@@ -12,6 +12,7 @@ export type RouteTask = {
 export type RouteProfile = {
   nationality: string;
   nationalityOther: string;
+  spanishCitizenship: string;
   arrival: string;
   situation: string;
   housing: string;
@@ -116,7 +117,7 @@ function normalizedCountryName(value: string) {
 export function getCitizenshipRoute(profile: RouteProfile) {
   const nationality = profile.nationality === "Otra nacionalidad" ? profile.nationalityOther : profile.nationality;
   const country = normalizedCountryName(nationality);
-  if (country === "espana") return "spanish" as const;
+  if (country === "espana" || profile.spanishCitizenship === "Sí") return "spanish" as const;
   if (isEuCitizenSituation(profile.situation) || europeanNationalities.has(country)) return "eu" as const;
   return "other" as const;
 }
@@ -229,7 +230,7 @@ export function getRoutePersonalizationNote(profile: RouteProfile) {
 
   const citizenshipRoute = getCitizenshipRoute(profile);
   if (citizenshipRoute === "spanish") {
-    return "Según la nacionalidad española que indicaste, la ruta omite los pasos de NIE y TIE.";
+    return "Según tu nacionalidad española, la ruta omite los pasos de NIE y TIE.";
   }
 
   if (citizenshipRoute === "eu") {
