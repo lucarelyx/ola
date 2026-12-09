@@ -6,15 +6,28 @@ import { useStudentProfile } from "@/components/profile/profile-provider";
 import { GuideCard } from "@/components/tramites/guide-card";
 import { Icon } from "@/components/ui/icon";
 import { guides } from "@/data/guides";
-import { tasks } from "@/data/tasks";
+import { getCitizenshipRoute, getRoutePersonalizationNote, getTasksForProfile } from "@/data/tasks";
 
 export default function DashboardPage() {
   const { completed } = useChecklist();
   const { profile } = useStudentProfile();
-  const progress = Math.round((completed.size / tasks.length) * 100);
-  const nextTasks = tasks.filter((task) => !completed.has(task.id)).slice(0, 3);
+  const routeTasks = getTasksForProfile(profile);
+  const completedCount = routeTasks.filter((task) => completed.has(task.id)).length;
+  const progress = Math.round((completedCount / routeTasks.length) * 100);
+  const nextTasks = routeTasks.filter((task) => !completed.has(task.id)).slice(0, 3);
   const nextTask = nextTasks[0];
-  const recommendedGuides = guides.filter((guide) => ["tie", "empadronamiento", "tarjeta-sanitaria", "cuenta-bancaria", "linea-movil"].includes(guide.slug));
+  const citizenshipRoute = getCitizenshipRoute(profile);
+  const euRoute = citizenshipRoute === "eu";
+  const tieRoute = routeTasks.some((task) => task.id === "tie-review");
+  const spanishRoute = citizenshipRoute === "spanish";
+  const recommendedSlugs = euRoute
+    ? ["certificado-ue", "empadronamiento", "tarjeta-sanitaria", "cuenta-bancaria", "linea-movil"]
+    : spanishRoute
+      ? ["empadronamiento", "tarjeta-sanitaria", "movilidad", "cuenta-bancaria", "linea-movil"]
+      : tieRoute
+        ? ["tie", "empadronamiento", "tarjeta-sanitaria", "cuenta-bancaria", "linea-movil"]
+        : ["nie", "empadronamiento", "tarjeta-sanitaria", "cuenta-bancaria", "linea-movil"];
+  const recommendedGuides = guides.filter((guide) => recommendedSlugs.includes(guide.slug));
   const nationality = profile.nationality === "Otra nacionalidad" ? profile.nationalityOther || "Otra nacionalidad" : profile.nationality || "Sin indicar";
   const arrivalMessage = profile.arrival === "Ya estoy en Barcelona"
     ? "Barcelona ya es tu casa. Vamos con lo que sigue."
@@ -44,7 +57,7 @@ export default function DashboardPage() {
           <div className="progress-ring" style={{ "--progress": progress + "%" } as React.CSSProperties}>
             <div><strong>{progress}<small>%</small></strong><span>PROGRESO</span></div>
           </div>
-          <span className="progress-caption">{completed.size} de {tasks.length} pasos completados</span>
+          <span className="progress-caption">{completedCount} de {routeTasks.length} pasos completados</span>
           <Link href="/checklist" className="progress-link">Ver checklist <Icon name="arrow-up-right" size={15} /></Link>
         </div>
         <div className="hero-contour contour-one" /><div className="hero-contour contour-two" />
@@ -56,6 +69,7 @@ export default function DashboardPage() {
             <div><p className="section-kicker">A CONTINUACIÓN</p><h3>Tus próximos pasos</h3></div>
             <Link href="/checklist" className="small-link">Ver todos <Icon name="arrow-right" size={15} /></Link>
           </div>
+          <div className="route-personalization-note"><Icon name="sparkles" size={16} /><span>{getRoutePersonalizationNote(profile)}</span></div>
           <div className="next-step-list">
             {nextTasks.map((task, index) => {
               const guide = guides.find((item) => item.slug === task.guideSlug);

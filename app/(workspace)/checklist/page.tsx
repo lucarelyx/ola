@@ -3,21 +3,25 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { useChecklist } from "@/components/checklist/checklist-provider";
+import { useStudentProfile } from "@/components/profile/profile-provider";
 import { Icon } from "@/components/ui/icon";
-import { tasks } from "@/data/tasks";
+import { getRoutePersonalizationNote, getTasksForProfile } from "@/data/tasks";
 
 const filters = ["Todos", "Pendientes", "Completados"] as const;
 type Filter = (typeof filters)[number];
 
 export default function ChecklistPage() {
   const { completed, toggle } = useChecklist();
+  const { profile } = useStudentProfile();
   const [filter, setFilter] = useState<Filter>("Todos");
-  const progress = Math.round((completed.size / tasks.length) * 100);
-  const shownTasks = useMemo(() => tasks.filter((task) => {
+  const profileTasks = useMemo(() => getTasksForProfile(profile), [profile]);
+  const completedCount = profileTasks.filter((task) => completed.has(task.id)).length;
+  const progress = Math.round((completedCount / profileTasks.length) * 100);
+  const shownTasks = useMemo(() => profileTasks.filter((task) => {
     if (filter === "Pendientes") return !completed.has(task.id);
     if (filter === "Completados") return completed.has(task.id);
     return true;
-  }), [completed, filter]);
+  }), [completed, filter, profileTasks]);
   const groups = Array.from(new Set(shownTasks.map((task) => task.category)));
 
   return (
@@ -30,10 +34,11 @@ export default function ChecklistPage() {
         </div>
         <div className="checklist-score">
           <strong>{progress}<small>%</small></strong>
-          <span>{completed.size} de {tasks.length} completados</span>
+          <span>{completedCount} de {profileTasks.length} completados</span>
         </div>
         <div className="checklist-progress-line"><span style={{ width: progress + "%" }} /></div>
       </section>
+      <div className="route-personalization-note"><Icon name="sparkles" size={16} /><span>{getRoutePersonalizationNote(profile)}</span></div>
       <div className="checklist-toolbar">
         <div className="filter-tabs" role="tablist" aria-label="Filtrar tareas">
           {filters.map((item) => <button key={item} type="button" role="tab" aria-selected={filter === item} className={filter === item ? "is-selected" : ""} onClick={() => setFilter(item)}>{item}</button>)}

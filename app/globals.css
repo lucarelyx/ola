@@ -417,6 +417,8 @@ button { color: inherit; }
 .checklist-summary-copy { position: relative; z-index: 1; }
 .checklist-summary h2 { font-size: 24px; }
 .checklist-summary-copy > p:last-child { margin: 0; color: #8490a0; font-size: 9px; }
+.route-personalization-note { display: flex; align-items: flex-start; gap: 8px; margin: 0 0 11px; padding: 10px 12px; border: 1px solid #e3eaf8; border-radius: 9px; color: #63728b; background: #f7f9fe; font-size: 12px; line-height: 1.55; }
+.route-personalization-note svg { flex: none; margin-top: 1px; color: #6280c5; }
 .checklist-score { position: relative; z-index: 1; display: flex; align-items: flex-end; flex-direction: column; gap: 4px; padding-right: 2px; }
 .checklist-score strong { color: var(--brand); font-size: 36px; font-weight: 550; letter-spacing: -.06em; }
 .checklist-score small { font-size: 17px; }

@@ -12,7 +12,7 @@ const questions = [
     field: "nationality",
     label: "¿Cuál es tu nacionalidad?",
     help: "Tu respuesta queda guardada en tu perfil. Si tu país no aparece, elige «Otra nacionalidad» y escríbelo como aparece en tus documentos.",
-    options: ["Argentina", "Bolivia", "Brasil", "Chile", "Colombia", "Ecuador", "España", "Estados Unidos", "Francia", "Italia", "México", "Perú", "Portugal", "Venezuela", "Otra nacionalidad", "Prefiero no indicarla"],
+    options: ["Argentina", "Alemania", "Austria", "Bélgica", "Bolivia", "Brasil", "Bulgaria", "Chile", "Chipre", "Colombia", "Croacia", "Dinamarca", "Ecuador", "Eslovaquia", "Eslovenia", "España", "Estados Unidos", "Estonia", "Finlandia", "Francia", "Grecia", "Hungría", "Irlanda", "Islandia", "Italia", "Letonia", "Liechtenstein", "Lituania", "Luxemburgo", "Malta", "México", "Noruega", "Países Bajos", "Perú", "Polonia", "Portugal", "Reino Unido", "República Checa", "Rumanía", "Suecia", "Suiza", "Venezuela", "Otra nacionalidad", "Prefiero no indicarla"],
   },
   {
     field: "arrival",
@@ -23,8 +23,8 @@ const questions = [
   {
     field: "situation",
     label: "¿Cuál es tu situación migratoria?",
-    help: "Elige lo que mejor describe tu situación. Siempre puedes cambiarlo.",
-    options: ["Estancia por estudios", "Ciudadanía de la Unión Europea", "Estoy revisando mi situación", "Otra situación", "Prefiero no indicarla"],
+    help: "Elige la opción que mejor te describe. La usaremos para mostrarte una guía de residencia orientativa.",
+    options: ["Estancia por estudios", "Ciudadanía de la Unión Europea", "Ciudadanía de Islandia, Liechtenstein, Noruega o Suiza", "Estoy revisando mi situación", "Otra situación", "Prefiero no indicarla"],
   },
   {
     field: "housing",
@@ -162,6 +162,7 @@ export default function OnboardingPage() {
               <div className="finished-summary">
                 <div><span>NACIONALIDAD</span><strong>{nationalityLabel || "Sin indicar"}</strong></div>
                 <div><span>LLEGADA</span><strong>{answers.arrival || "Sin indicar"}</strong></div>
+                <div><span>SITUACIÓN</span><strong>{answers.situation || "Sin indicar"}</strong></div>
                 <div><span>ALOJAMIENTO</span><strong>{answers.housing || "Sin indicar"}</strong></div>
                 <div><span>NIE</span><strong>{statusLabel(answers.nie, "Número indicado")}</strong></div>
                 <div><span>TIE</span><strong>{statusLabel(answers.tie, "Tarjeta indicada")}</strong></div>

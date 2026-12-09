@@ -135,6 +135,65 @@ export const guides: Guide[] = [
     ],
   },
   {
+    slug: "certificado-ue",
+    title: "Registro de ciudadanía UE",
+    category: "Identificación",
+    summary: "Comprueba cuándo debes inscribirte y qué documentos presentar si eres ciudadano/a de la UE, el EEE o Suiza.",
+    icon: "globe",
+    tone: "blue",
+    purpose:
+      "El certificado de registro acredita la residencia en España de una persona ciudadana de la UE, del EEE o de Suiza. Al expedirlo, también figura el número NIE.",
+    requirements: [
+      "Para estancias inferiores a tres meses, el Ministerio del Interior indica que basta con llevar un pasaporte o documento nacional de identidad vigente.",
+      "Si vas a residir en España más de tres meses, debes solicitar la inscripción si cumples alguna de las condiciones oficiales.",
+      "Si estudias, el Ministerio pide matrícula en un centro reconocido, cobertura sanitaria en España y una declaración de recursos suficientes.",
+    ],
+    documents: [
+      "Formulario EX-18 cumplimentado y firmado.",
+      "Pasaporte o documento nacional de identidad vigente, original y copia.",
+      "Para estudiantes: justificante de matrícula, seguro médico con cobertura en España y declaración responsable de recursos suficientes.",
+      "Justificante del pago de la tasa modelo 790, código 012. Revisa el importe vigente al generarlo.",
+    ],
+    steps: [
+      "Confirma tu nacionalidad y cuánto tiempo residirás en España. La inscripción corresponde a residencias superiores a tres meses, si cumples las condiciones.",
+      "Reúne los documentos según tu situación. Si estudias, prepara matrícula, cobertura sanitaria y declaración de recursos.",
+      "Completa el EX-18 y paga la tasa 790-012.",
+      "Pide cita previa en la provincia donde vivirás y presenta la solicitud personalmente en Extranjería o en la Comisaría indicada.",
+      "Hazlo dentro de los tres meses desde tu entrada en España. El Ministerio indica que el certificado se expide de forma inmediata y contiene tu NIE.",
+    ],
+    responsible: "Oficina de Extranjería o Comisaría de Policía de la provincia de residencia.",
+    timing: "Solicitud dentro de los tres meses desde la entrada en España; expedición inmediata al presentar la solicitud, según el Ministerio del Interior.",
+    cost: "Tasa modelo 790, código 012. Comprueba el importe vigente en la sede oficial.",
+    commonMistakes: [
+      "Confundir el certificado de registro UE con la TIE.",
+      "Presentar la solicitud sin los documentos específicos de estudiante.",
+      "Esperar más de tres meses desde la entrada para iniciar el trámite.",
+    ],
+    keywords: ["UE", "EEE", "Suiza", "certificado verde", "EX-18", "NIE", "registro ciudadano europeo"],
+    sources: [
+      {
+        label: "Ministerio del Interior · estancia y residencia UE",
+        href: "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/extranjeria/ciudadanos-de-la-union-europea/estancia-y-residencia",
+      },
+      {
+        label: "Ministerio de Inclusión · descargar EX-18",
+        href: "https://ciudadaniaexterior.inclusion.gob.es/documents/d/migraciones/ex18-formulario-inscripcion-en-el-rce-residencia-ciudadano-de-la-ue-editable.pdf",
+      },
+      {
+        label: "Ministerio del Interior · tasa 790, código 012",
+        href: "https://sede.policia.gob.es/Tasa790_012/",
+      },
+      {
+        label: "Cita previa de Extranjería",
+        href: "https://icp.administracionelectronica.gob.es/icpplus/index.html",
+      },
+    ],
+    actions: [
+      { label: "Descargar EX-18", href: "https://ciudadaniaexterior.inclusion.gob.es/documents/d/migraciones/ex18-formulario-inscripcion-en-el-rce-residencia-ciudadano-de-la-ue-editable.pdf", icon: "file" },
+      { label: "Pedir cita previa", href: "https://icp.administracionelectronica.gob.es/icpplus/index.html", icon: "calendar" },
+    ],
+  },
+  {
     slug: "empadronamiento",
     title: "Empadronamiento",
     category: "Trámites locales",
