@@ -32,6 +32,7 @@ export default function DashboardPage() {
   const nationalitySummary = profile.spanishCitizenship === "Sí" && nationality !== "España" && nationality !== "Sin indicar"
     ? nationality + " + España"
     : nationality;
+  const padronPending = profile.housing === "Estoy buscando alojamiento";
   const arrivalMessage = profile.arrival === "Ya estoy en Barcelona"
     ? "Barcelona ya es tu casa. Vamos con lo que sigue."
     : profile.arrival
@@ -100,7 +101,7 @@ export default function DashboardPage() {
             <div><span>ALOJAMIENTO</span><strong><i className={"fact-status " + (profile.housing.startsWith("Sí") ? "fact-status-ready" : "fact-status-pending")} /> {profile.housing || "Sin indicar"}</strong></div>
             <div><span>NIE</span><strong><i className={"fact-status " + (profile.nie.startsWith("Sí") ? "fact-status-ready" : "fact-status-pending")} /> {profile.nie || "Sin indicar"}</strong></div>
             <div><span>TIE</span><strong><i className={"fact-status " + (profile.tie.startsWith("Sí") ? "fact-status-ready" : "fact-status-pending")} /> {profile.tie || "Sin indicar"}</strong></div>
-            <div><span>PADRÓN</span><strong><i className={"fact-status " + (profile.padron.startsWith("Sí") ? "fact-status-ready" : "fact-status-pending")} /> {profile.padron || "Sin indicar"}</strong></div>
+            <div><span>PADRÓN</span><strong><i className={"fact-status " + (!padronPending && profile.padron.startsWith("Sí") ? "fact-status-ready" : "fact-status-pending")} /> {padronPending ? "Pendiente" : profile.padron || "Sin indicar"}</strong></div>
           </div>
           <Link className="profile-panel-link" href="/onboarding">Editar mis respuestas <Icon name="arrow-up-right" size={16} /></Link>
         </section>

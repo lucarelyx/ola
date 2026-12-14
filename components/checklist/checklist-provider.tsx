@@ -2,6 +2,7 @@
 
 import { createContext, useContext, useEffect, useMemo, useState } from "react";
 import type { ReactNode } from "react";
+import { useStudentProfile } from "@/components/profile/profile-provider";
 
 const storageKey = "ola-checklist-v1";
 
@@ -15,6 +16,7 @@ const ChecklistContext = createContext<ChecklistContextValue | null>(null);
 export function ChecklistProvider({ children }: { children: ReactNode }) {
   const [completed, setCompleted] = useState<Set<string>>(new Set());
   const [ready, setReady] = useState(false);
+  const { profile, ready: profileReady } = useStudentProfile();
 
   useEffect(() => {
     try {
@@ -35,6 +37,16 @@ export function ChecklistProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     if (ready) window.localStorage.setItem(storageKey, JSON.stringify([...completed]));
   }, [completed, ready]);
+
+  useEffect(() => {
+    if (!ready || !profileReady || profile.housing !== "Estoy buscando alojamiento") return;
+    setCompleted((current) => {
+      if (!current.has("padron-docs")) return current;
+      const next = new Set(current);
+      next.delete("padron-docs");
+      return next;
+    });
+  }, [profile.housing, profileReady, ready]);
 
   const value = useMemo(
     () => ({

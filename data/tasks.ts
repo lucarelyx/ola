@@ -190,6 +190,15 @@ export function getTasksForProfile(profile: RouteProfile) {
       };
     }
 
+    if (task.id === "padron-docs" && profile.housing === "Estoy buscando alojamiento") {
+      return {
+        ...task,
+        title: "Completa el empadronamiento cuando tengas domicilio",
+        description: "Cuando confirmes dónde vivirás, revisa qué justificante de domicilio necesitas para el padrón.",
+        statusLabel: "Pendiente",
+      };
+    }
+
     if (task.id === "padron-docs" && profile.padron.startsWith("Sí")) {
       return {
         ...task,

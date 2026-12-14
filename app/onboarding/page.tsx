@@ -103,6 +103,7 @@ export default function OnboardingPage() {
   const nationalityLabel = answers.nationality === "Otra nacionalidad" ? nationalityOther || answers.nationality : answers.nationality;
   const hasSpanishCitizenship = answers.nationality === "España" || answers.spanishCitizenship === "Sí";
   const statusLabel = (value: string, positive: string) => value.startsWith("Sí") ? positive : value === "Todavía no" ? "Pendiente" : value || "Sin indicar";
+  const padronLabel = answers.housing === "Estoy buscando alojamiento" ? "Pendiente" : statusLabel(answers.padron, "Indicado como completado");
 
   return (
     <main className="onboarding-page">
@@ -180,7 +181,7 @@ export default function OnboardingPage() {
                 <div><span>ALOJAMIENTO</span><strong>{answers.housing || "Sin indicar"}</strong></div>
                 <div><span>NIE</span><strong>{statusLabel(answers.nie, "Número indicado")}</strong></div>
                 <div><span>TIE</span><strong>{statusLabel(answers.tie, "Tarjeta indicada")}</strong></div>
-                <div><span>PADRÓN</span><strong>{statusLabel(answers.padron, "Indicado como completado")}</strong></div>
+                <div><span>PADRÓN</span><strong>{padronLabel}</strong></div>
               </div>
               <div className="onboarding-form-footer">
                 <button className="button button-back" type="button" onClick={() => setStep(visibleQuestions.length - 1)}>
